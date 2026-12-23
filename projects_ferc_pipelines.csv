@@ -1,0 +1,586 @@
+approval_year,issued,docket,project,state,filed,completed,miles,mmcfd,hp
+2026,,CP24-13-000,"MountainWest Overthrust Pipeline, LLC, Westbound Compression Expansion Project",WY,2026-03-11,2026-06-29,0.26,325.0,31800.0
+2026,,CP25-209-000,"Great Basin Gas Transmission Company, 2026 Expansion Project",NV,2025-04-15,2026-05-12,2.32,8.13,0.0
+2026,,CP25-219-000,"Gulf South Pipeline Company, LLC, Southeast Compression Utility and Reliability Expansion Project",LA,2025-04-16,2026-04-16,0.0,280.0,78765.0
+2026,,CP25-514-000,"Tennessee Gas Pipeline Company, L.L.C., Mississippi Crossing Project","AL, MS",2025-06-30,2026-07-31,208.0,2100.0,182970.0
+2026,,CP25-517-000,"Elba Express Company, L.L.C. ; Southern Natural Gas Company, L.L.C., Southern System Expansion 4 Project","AL, GA, MS",2025-06-30,2026-07-31,291.3,1783.39,272170.0
+2026,,CP25-525-000,"TTC Connector, LLC, TTC Project",TX,2025-07-21,2026-06-05,25.0,300.0,11000.0
+2026,,CP25-527-000,"Nueva Era Dos, LLC, Border Crossing",TX,2025-07-24,2026-05-29,0.68,0.0,0.0
+2026,,CP25-528-000,"Eastern Gas Transmission and Storage, Inc., Appalachian Reliability Project","OH, PA",2025-07-24,2026-06-18,3.9,550.0,31600.0
+2026,,CP25-530-000,"Texas Eastern Transmission, LP, Danville Compressor Station Replacement Project",KY,2025-08-01,2026-06-01,0.0,0.0,1330.0
+2026,,CP25-547-000,"Gulf South Pipeline Company, LLC ; Texas Gas Transmission, LLC, Kosciusko Junction Pipeline Project",MS,2025-09-12,2026-09-10,111.0,1175.0,95499.0
+2026,,CP25-549-000,"Texas Gas Transmission, LLC, Kosciusko Junction Pipeline Project",MS,2025-09-12,2026-09-10,0.0,0.0,20952.0
+2026,,CP25-551-000,"Great Basin Gas Transmission Company, Gabbs Lateral Naval Air Station Fallon Relocation Project",NV,2025-09-29,2026-06-23,32.6,0.0,0.0
+2026,,CP26-104-000,"Venture Global Gator Express, LLC, Gator Express Uprate Project",LA,2026-02-25,2026-09-10,0.0,627.0,0.0
+2026,,CP26-16-000,"Texas Gas Transmission, LLC, Carnation Project",OH,2025-10-31,2026-09-10,0.0,170.0,14189.0
+2026,,CP26-183-000,"Pan-Hugoton Gathering Company LLC ; Scout V Hugoton Gathering, LP, West Hugoton System - Abandonment by Sale","KS, OK",2026-04-02,2026-08-18,0.0,0.0,0.0
+2026,,CP26-2-000,"Enable Mississippi River Transmission, LLC, EMRT Big Hollow Project","IL, MO",2025-10-06,2026-06-10,9.55,200.0,0.0
+2026,,CP26-24-000,"Texas Eastern Transmission, LP, Kosciusko Compressor Station Replacement Project",MS,2025-11-13,2026-09-14,0.0,0.0,7720.0
+2026,,CP26-567-000,"Southern Natural Gas Company, L.L.C., North System Expansion 2 Project","AL, MS",2026-08-21,2026-09-16,4.5,10.5,0.0
+2026,,CP25-10-000,"Transcontinental Gas Pipe Line Company, LLC, Southeast Supply Enhancement Project","AL, GA, NC, VA",2024-10-29,2026-01-29,54.9,1597.0,209607.0
+2026,,CP25-19-000,"Southern Star Central Gas Pipeline, Inc., Cedar Vale Compressor Station Project",OK,2024-11-18,2026-01-13,0.0,133.0,6091.0
+2026,,CP25-491-000,"Texas Eastern Transmission, LP, Appalachia to Market III Project","DE, PA",2025-05-15,2026-02-25,2.0,32.0,6500.0
+2026,,CP25-497-000,"Northwest Pipeline LLC, Wild Trail Project",UT,2025-05-21,2026-03-19,0.0,58.0,11110.0
+2026,,CP25-79-000,"ANR Pipeline Company, Heartland Project","IL, WI",2025-02-20,2026-01-22,68.9,473.0,44650.0
+2026,,CP25-94-000,"Rockies Express Pipeline LLC, Decatur Lateral Project",IL,2025-02-28,2026-03-19,16.7,181.0,0.0
+2025,,CP25-54-000,"Gulf South Pipeline Company, LLC, Parks Line Upgrade and Sorrento Station Project (PLUSS Project)",LA,2025-01-28,2025-12-02,1.65,236.0,12510.0
+2025,,CP25-30-000,"Florida Gas Transmission Company, LLC, South Central Louisiana Project",LA,2024-12-13,2025-11-24,0.0,75.0,17100.0
+2025,,CP25-29-000,"Eastern Gas Transmission and Storage, Inc., Capital Area Project","PA, VA",2024-12-11,2025-11-20,0.0,67.5,22240.0
+2025,,CP25-89-000,"Northwest Pipeline LLC, Acquisition and Reliability Project","OR, WA",2025-02-27,2025-11-20,18.0,253.4,5500.0
+2025,,CP25-37-000,"Transwestern Pipeline Company, LLC, WT-0 Compressor Station Project",NM,2024-12-20,2025-10-16,0.0,80.0,13220.0
+2025,,CP25-12-000,"Rover Pipeline LLC, Rover–Bulger CS and Harmon Creek MS Expansion Project",PA,2024-10-31,2025-09-19,0.0,400.0,2750.0
+2025,,CP24-512-000,"Texas Connector Pipeline, LLC, Amendment to Texas Connector Project","LA, TX",2024-08-12,2025-06-26,3.2,488.0,45984.0
+2025,,CP24-520-000,"El Paso Natural Gas Company, L.L.C., Maricopa Lateral Expansion Project",AZ,2024-09-17,2025-07-24,0.0,50.52,5000.0
+2025,,CP25-10-000,"Transcontinental Gas Pipe Line Company,, Southeast Supply Enhancement Project","AL, GA, NC, VA",2024-10-29,2025-03-05,54.9,1597.0,209607.0
+2025,,CP24-514-000,"National Fuel Gas Supply Corporation, Tioga Pathway Project",PA,2024-08-21,2025-05-05,23.32,190.0,0.0
+2025,,CP24-510-000,"Florida Gas Transmission Company, LLC, Southeast Texas Project","LA, TX",2024-08-08,2025-03-20,0.0,150.0,5000.0
+2025,,CP24-468-000,"Gulf South Pipeline Company, LLC ; Texas Gas Transmission. LLC, Eunice Reliability and Lake Charles Supply Project",LA,2024-05-08,2025-04-17,0.0,120.0,15359.0
+2025,,CP23-516-000,"East Tennessee Natural Gas, LLC, Ridgeline Expansion Project",TN,2023-07-18,2025-04-02,122.0,395.0,14600.0
+2025,,CP24-496-000,"Rover Pipeline LLC, Rover–Berne Meter Station Expansion Project",OH,2024-07-18,2024-10-30,0.0,50.0,0.0
+2025,,CP24-8-000,"Natural Gas Pipeline Company of America, Texas-Louisiana Expansion Project",TX,2023-10-18,2024-11-21,0.0,300.0,21540.0
+2025,,CP24-492-000,"Hess Tioga Gas Plant LLC, North Dakota Natural Gas Pipeline Project",ND,2024-07-12,2024-12-19,60.5,60.0,1600.0
+2024,,CP24-60-000,"Northern Natural Gas Company, Northern Lights 2025 Expansion","MN, WI",2024-02-16,2025-02-19,8.62,46.06,0.0
+2024,,CP22-022-000,"Venture Global CP Express, LLC ; Venture Global CP2 LNG, LLC, CP Express","LA, TX",2021-12-03,2024-06-27,91.4,4400.0,187000.0
+2024,,CP23-029-000,"Saguaro Connector Pipeline, L.L.C., Saguaro Connector Pipeline Project",TX,2024-01-24,2024-02-15,0.19,2834.0,0.0
+2024,,CP23-131-000,"East Tennessee Natural Gas, LLC, System Alignment Program","NC, TN, VA",2023-03-31,2024-03-21,22.5,0.0,26000.0
+2024,,CP23-194-000,"Transcontinental Gas Pipe Line Company,, Alabama Georgia Connector Project","AL, GA",2023-04-19,2024-03-21,0.0,63.8,26365.0
+2024,,CP23-466-000,"Great Basin Gas Transmission Company, 2024 Expansion Project",NV,2023-05-01,2024-04-25,3.41,5.67,0.0
+2024,,CP23-492-000,"Florida Gas Transmission Company, LLC, South Louisiana Project","LA, MS",2023-06-02,2024-04-25,0.0,100.0,26000.0
+2024,,CP23-523-000,"ANR Pipeline Company, Oak Grove Enhancement Project",LA,2023-08-01,2024-07-25,33.0,0.0,0.0
+2024,,CP23-535-000,"WBI Energy Transmission, Inc., South Spearfish Project",SD,2023-08-28,2024-06-12,4.7,0.0,0.0
+2024,,CP23-544-000,"Northern Border Pipeline Company, Bison XPress Project",ND,2023-09-15,2024-10-17,0.0,0.0,67626.0
+2024,,CP24-013-000,"MountainWest Overthrust Pipeline, LLC, Westbound Compression Expansion Project",WY,2023-11-02,2024-10-17,0.26,325.0,31800.0
+2023,,CP21-00113-000,"Alliance Pipeline L.P., Three Rivers Interconnection Project",IL,2021-04-01,2023-03-17,2.85,210.0,0.0
+2023,,CP21-00465-000,"Driftwood Pipeline LLC, Line 200 and Line 300 Project",LA,2021-06-17,2023-04-21,67.7,4600.0,211200.0
+2023,,CP21-00465-001,"Driftwood Pipeline LLC, Line 200 and Line 300 Project",LA,2021-10-20,2023-04-21,2.4,0.0,0.0
+2023,,CP21-00465-002,"Driftwood Pipeline LLC, Line 200 and Line 300 Project",LA,2021-10-29,2023-04-21,0.0,1100.0,0.0
+2023,,CP21-00498-000,"Columbia Gas Transmission, LLC, Virginia Electrification Project",VA,2021-09-21,2023-03-17,0.0,35.0,6750.0
+2023,,CP22-00002-000,"Gas Transmission Northwest LLC, GTN XPress Project","ID, OR, WA",2021-10-04,2023-10-23,0.0,150.0,50980.0
+2023,,CP22-00015-000,"Texas Eastern Transmission, LP, Venice Extension Project",LA,2021-11-10,2023-09-26,3.0,1260.0,44000.0
+2023,,CP22-00044-000,"Equitrans, L.P., Ohio Valley Connector Expansion Project","OH, PA, WV",2022-02-01,2023-06-15,5.5,350.0,83960.0
+2023,,CP22-00138-000,"Northern Natural Gas Company, Northern Lights 2023 Expansion","MN, WI",2022-03-28,2023-09-25,9.38,50.89,0.0
+2023,,CP22-00461-000,"Transcontinental Gas Pipe Line Company,, Southside Reliability Enhancement Project","NC, VA",2022-05-24,2023-07-31,0.0,423.4,49000.0
+2023,,CP22-00466-000,"WBI Energy Transmission, Inc., Wahpeton Expansion Project",ND,2022-05-27,2023-10-23,60.5,20.6,0.0
+2023,,CP22-00468-000,"Rockies Express Pipeline LLC ; Trailblazer Pipeline Company LLC, Trailblazer Conversion Project","CO, NE, WY",2022-05-31,2023-10-23,41.0,0.0,7800.0
+2023,,CP22-00486-000,"Texas Eastern Transmission, LP, Appalachia to Market II & Armagh & Entriken HP Replacement Project","NJ, PA",2022-07-07,2023-10-23,2.0,55.0,7000.0
+2023,,CP22-00501-000,"Transcontinental Gas Pipe Line Company,, Southeast Energy Connector Project",AL,2022-08-22,2023-11-16,1.9,150.0,11110.0
+2023,,CP22-00502-000,"Transcontinental Gas Pipe Line Company,, Commonwealth Energy Connector Project",VA,2022-08-24,2023-11-16,6.35,105.0,33000.0
+2023,,CP22-00503-000,"Columbia Gas Transmission, LLC, Virginia Reliability Project",VA,2022-08-24,2023-11-16,49.0,100.0,8200.0
+2023,,CP21-94-000,"Transcontinental Gas Pipe Line Company,, Regional Energy Access Expansion Project","MD, NJ, PA",2021-03-26,2023-01-11,36.1,829.4,82749.0
+2022,,CP21-78-000,"ANR Pipeline Company, Wisconsin Access Project",WI,2021-03-12,2022-05-19,0.0,50.71,0.0
+2022,,CP21-197-000,"Kern River Gas Transmission Company, Delta Lateral Project",UT,2021-04-23,2022-05-19,35.84,140.0,0.0
+2022,,CP20-27-000,"North Baja Pipeline, LLC, North Baja XPress Project","AZ, CA",2019-12-16,2022-04-21,0.0,495.0,31900.0
+2022,,CP20-48-000,"Iroquois Gas Transmission System, L.P., Enhancement by Compression Project","CT, NY",2020-02-03,2022-03-25,0.0,125.0,48000.0
+2022,,"CP20-50-000, CP20-51-000","Tennessee Gas Pipeline Company, L.L.C., Southern Natural Gas Company, L.L.C., Evangeline Pass Expansion Project","LA, LA, MS",2020-02-07,2022-03-25,13.1,1100.0,23470.0
+2022,,"CP20-484-000, CP20-485-000","ANR Pipeline CompanyGreat Lakes Gas, Transmission Limited Par, Alberta XPress Project",LA,2020-06-22,2022-04-21,0.0,165.0,15900.0
+2022,,CP20-493-000,"Tennessee Gas Pipeline Company, L.L.C., East 300 Upgrade Project","NJ, PA",2020-06-30,2022-04-21,0.0,115.0,50607.0
+2022,,CP20-527-000,"Columbia Gulf Transmission, LLC, East Lateral XPress Project",LA,2020-09-24,2022-03-25,8.14,183.0,46940.0
+2022,,CP21-467-000,"Texas Gas Transmission. LLC, Henderson County Expansion Project","IN, KY",2021-06-25,2022-10-20,24.0,220.0,4863.0
+2022,,CP22-40-000,"Eastern Shore Natural Gas Company, Southern Expansion Project",DE,2022-01-18,2022-12-15,0.0,7.3,1875.0
+2021,2021-06-01,"CP20-00052-000, CP20-00052-001, PF19-00007-000","WBI Energy Transmission, Inc./North Bakken Expansion Project Amendment",ND,2020-07-28,,92.5,250.0,15000.0
+2021,2021-06-01,"CP20-00068-000, CP20-00070-000, PF19-00003-000","Enable Gas Transmission, LLC, Enable Gulf Run Transmission, LLC/Gulf Run Pipeline, Line CP Modifications","LA, TX",2020-02-28,,134.0,1723.2,0.0
+2021,2021-05-20,CP20-00486-000,Tuscarora Gas Transmission Company/Tuscarora XPress,NV,2020-06-24,,0.0,15.0,780.0
+2021,2021-05-20,"CP20-00503-000, PF20-00001-000",Northern Natural Gas Company/Northern Lights 2021 Expansion,MN,2020-07-31,,1.51,45.69,12253.0
+2020,2020-10-15,CP20-30-000,"Texas Eastern Transmission, LP/Middlesex Extension Project",NJ,2019-12-19,,1.75,264.0,
+2020,2020-09-30,CP20-436-000,"Texas Eastern Transmission, LP/Appalachia to Market Project",PA,2020-05-01,,0.8,18.0,
+2020,2020-06-18,CP20-16-000,Portland Natural Gas Transmission System/Westbrook XPress Project Phases II and III,ME,2019-11-18,,,131.2,15900.0
+2020,2020-06-18,CP20-8-000,ANR Pipeline Company/Grand Chenier XPress Project,LA,2019-10-28,,,400.0,50840.0
+2020,2020-06-18,CP19-517-000,"Gulf South Pipeline Company, LLC/Lamar County Expansion Project",MS,2019-09-30,,3.4,200.0,5000.0
+2020,2020-06-18,CP19-512-000,"Texas Eastern Transmission, LP/Cameron Extension Project",LA,2019-09-26,,20.0,750.0,30000.0
+2020,2020-10-15,"CP19-495-000, PF18-6-000","Summit Permian Transmission, LLC, Double E Pipeline, LLC/Double E Pipeline Project","NM, TX",2018-10-17,,132.9,1350.0,
+2020,2020-07-16,"CP19-491-000, CP19-494-000, PF17-10-000, PF19-1-000","National Fuel Gas Supply Corporation, Transcontinental Gas Pipe Line Company/FM100 Project, Leidy South Project",PA,2019-07-18,,43.11,912.4,162057.0
+2020,2020-09-17,CP19-488-000,"Columbia Gulf Transmission, LLC/Louisiana XPress Project",LA,2019-07-16,,,493.0,140820.0
+2020,2020-09-17,CP19-484-000,Kinder Morgan Louisiana Pipeline LLC/Acadiana Project,LA,2019-06-28,,,894.0,95700.0
+2020,2020-06-18,"CP19-14-000, PF18-4-000","*Mountain Valley Pipeline, LLC/Southgate Project","NC, VA",2018-11-06,,73.0,375.0,28915.0
+2019,2019-12-27,CP20-04-000,"Vector Pipeline L.P., Blue Water Energy Center Project",MI,2019-10-15,,1.24,525.0,0.0
+2019,2019-12-20,CP18-46,"Adelphia Gateway, LLC, Adelphia Gateway Pipeline","PA, DE",2018-01-12,,4.75,850.0,11250.0
+2019,2019-12-19,CP18-548,"Eastern Shore Natural Gas Company, Del-Mar Energy Pathway Project","MD, DE",2018-09-14,,19.47,14.3,0.0
+2019,2019-12-19,CP19-07,"Tennessee Gas Pipeline Company, L.L.C., 261 Upgrade Projects","CT, MA",2018-10-19,,2.1,72.4,4418.0
+2019,2019-12-19,P19-26,"Dominion Energy Transmission, Inc., West Loop Project","PA, OH",2018-12-18,,5.1,150.0,0.0
+2019,2019-11-22,"CP16-454, CP16-455, PF15-20","Rio Bravo Pipeline Company, LLC, Rio Grande LNG, LLC, Rio Bravo Pipeline Company LLC, Rio Grande LNG Terminal and Pipeline System Project, Rio Grande LNG Terminal, Rio Bravo Pipeline Project",TX,2016-05-05,,139.4,4500.0,600000.0
+2019,2019-11-22,CP18-332,"El Paso Natural Gas Company, L.L.C., South Mainline Expansion Project","AZ, NM, TX",2018-04-26,,17.0,321.0,26440.0
+2019,2019-10-17,CP18-186,"Transcontinental Gas Pipe Line Company, Southeastern Trail Project","VA, SC, GA, LA",2018-04-11,,7.72,296.38,60720.0
+2019,2019-10-10,"CP18-512, CP18-513, PF15-26","Cheniere Corpus Christi Pipeline, L.P., Corpus Christi Liquefaction, LLC, Corpus Christi Liquefaction Stage III, L, Stage 3 LNG Facilities, Stage 3 Pipeline",TX,2018-06-28,,21.0,1500.0,44000.0
+2019,2019-10-10,CP18-538,"Sendero Carlsbad Gateway, LLC, Limited Jurisdiction Certificate","NM, TX",2018-08-09,,23.28,400.0,0.0
+2019,2019-10-17,CP19-52-000,"Natural Gas Pipeline Company of America, Lockridge Extension Project",TX,2019-01-18,,16.84,500.0,0.0
+2019,2019-09-30,"CP17-66-000, CP17-67-000, PF15-27-000","Venture Global Plaquemines LNG, LLC, Venture Global Gator Express, LLC, Gator Express, Plaquemines LNG",LA,2015-07-02,,26.8,3940.0,0.0
+2019,2019-09-30,CP18-487-000,"Natural Gas Pipeline Company of America, SPL Project",LA,2018-05-18,,0.0,400.0,22490.0
+2019,2019-09-20,"CP18-102-000, CP18-103-000","Cheyenne Connector, LLC, Rockies Express Pipeline LLC, Cheyenne Connector Pipeline Project",CO,2018-03-05,,70.0,600.0,32100.0
+2019,2019-07-18,CP18-525-000,"Gulf South Pipeline Company, LP, Willis Lateral Project",TX,2018-07-13,,19.0,200.0,15876.0
+2019,2019-07-02,CP19-32-000,"Portland Natural Gas Transmission System, Westbrook XPress","NH, ME",2018-12-21,,0.0,,0.0
+2019,2019-05-03,"CP17-101-000, PF16-05",Transcontinental Gas Pipe Line Company; Northeast Supply Enhancement Project,"NJ, NY, PA",2017-03-27,,37.09,400.0,53902.0
+2019,2019-04-18,"CP17-20, CP17-21, CP17-21-001, CP18-07, PF15-18, PF15-19, PF17-05","PORT ARTHUR LNG, LLC, Port Arthur Pipeline, LLC, PALNG Common Facilities Company, LLC; Liquefaction Project, Pipeline Facilities Project, Louisiana Connector Project","LA, TX",2016-11-29,,169.85,4000.0,154952.0
+2019,2019-04-18,"CP17-117-000, CP17-118-000, PF16-006-000","Driftwood LNG LLC, Driftwood LNG Pipeline LLC, Driftwood Pipeline LLC, Driftwood LNG, Driftwood Pipeline",LA,2017-03-31,,96.0,4000.0,296500.0
+2019,2019-03-07,CP18-89-000,"Empire Pipeline, Inc., Empire North Project","PA, NY",2018-02-16,,0.0,205.0,53068.0
+2019,2019-02-22,"CP18-534, PF18-1-000","Northern Natural Gas Company, Northern Lights 2019 and Rochester Expansion Projects",MN,2018-07-27,,31.3,138.5,42953.0
+2019,2019-02-21,CP18-506-000,"Portland Natural Gas Transmission System, Portland XPress Project Phase III","MA, ME",2018-06-19,,0.0,46.71,6300.0
+2019,2019-02-21,"CP18-534-000, PF18-01-000","Northern Natural Gas Company, Northern Lights 2019 and Rochester Expansion Projects",MN,2018-07-27,,31.3,138.5,42953.0
+2019,2019-02-21,"CP15-550-000, CP15-551-000, CP15-551-001, PF15-2-000","Venture Global Calcasieu Pass, LLC, TransCameron Pipeline, LLC, Venture Global Calcasieu Pass LNG Terminal and Pipeline Project, TransCameron Pipeline Project, Venture Global Calcasieu Pass LNG Terminal",LA,2016-06-28,,42.7,2125.0,0.0
+2018,2018-12-12,CP18-18-000,"Transcontinental Gas Pipe Line Company, Gateway Expansion Project",NJ,2017-11-15,,0.0,65.0,27500.0
+2018,2018-12-07,CP18-06-000,"RH energytrans, LLC, Risberg Line Project","PA, OH",2017-10-16,,59.9,55.0,1862.0
+2018,2018-11-16,CP18-26-000,"Texas Eastern Transmission, LP, Lambertville East Expansion Project",NJ,2017-12-07,,0.0,60.0,7000.0
+2018,2018-11-13,CP18-479-000,"Portland Natural Gas Transmission System, Phase II of the Portland XPress Project","MA, ME",2018-05-07,,0.0,11.32,0.0
+2018,2018-10-26,CP18-251-000,"Portland Natural Gas Transmission System, Presidential Permit Amendment","NH, ME, MA",2018-04-20,,0.0,39.84,0.0
+2018,2018-10-01,"CP18-37-000, CP18-38-000","Sierrita Gas Pipeline LLC, Compressor Expansion Project, Presidential Permit Amendment",AZ,2017-12-21,,0.0,748.94,15900.0
+2018,2018-08-13,"CP17-458-000, PF17-03-000","Cheniere Midstream Holdings, Inc., Midship Pipeline Company, LLC, Midcontinent Supply Header Interstate Pipeline Project",OK,2016-11-09,,233.3,1440.0,118400.0
+2018,2018-08-10,CP17-490-000,"Transcontinental Gas Pipe Line Company, Rivervale South to Market Project",NJ,2017-08-31,,0.61,190.0,0.0
+2018,2018-08-06,CP18-108-000,"Florida Southeast Connection, LLC, Acquisition of Riviera Lateral",FL,2018-03-09,,38.0,384.0,10500.0
+2018,2018-08-06,CP18-24-000,Steel Reef Pipelines US LLC Border Crossing,ND,2017-12-08,,0.05,30.0,0.0
+2018,2018-08-03,"CP17-40-000, CP17-40-001","Spire STL Pipeline LLC, Spire STL Pipeline","IL, MO",2017-04-21,,65.0,400.0,0.0
+2018,2018-07-19,CP17-80,"Columbia Gas Transmission, LLC, Eastern Panhandle Expansion Project","PA, WV",2017-03-15,,3.37,47.5,0.0
+2018,2018-07-19,CP18-10-000,"Texas Eastern Transmission, LP TX-LA Markets Project","LA, TX",2017-10-19,,0.0,157.5,0.0
+2018,2018-07-05,CP18-35-000,"Tennessee Gas Pipeline Company, L.L.C., Presidential Permit Amendment",TX,2017-12-20,,0.0,283.0,0.0
+2018,2018-07-05,CP18-36-000,"Tennessee Gas Pipeline Company, L.L.C., Presidential Permit Amendmentt",TX,2017-12-20,,0.0,100.0,0.0
+2018,2018-05-30,CP17-463-000,"Florida Southeast Connection, LLC Okeechobee Lateral",FL,2017-06-14,,5.2,400.0,0.0
+2018,2018-05-17,CP17-476-000,"Gulf South Pipeline Company, LP Westlake Expansion Project",LA,2017-07-20,,0.3,200.0,10000.0
+2018,2018-05-15,"CP17-471-000, PF17-2-000",Paiute Pipeline Company Paiute 2018 Expansion Project,NV,2017-07-05,,8.46,5.64,0.0
+2018,2018-04-06,"CP17-56, CP17-57","Brazoria Interconnector Gas Pipeline LLC, Texas Eastern Transmission, LP, Stratton Ridge Expansion Project",TX,2017-02-03,,0.5,322.0,12500.0
+2018,2018-04-05,CP17-8,"Florida Gas Transmission Company, LLC, East-West Project","LA, TX",2016-10-31,,24.7,275.0,0.0
+2018,2018-03-15,"CP17-409, PF17-1","DTE Midstream Appalachia, LLC, Birdsboro Pipeline Project",PA,2017-05-01,,13.19,79.0,0.0
+2018,2018-02-15,CP15-499-000 CP15-499-001 CP17-26,"Texas Eastern Transmission, LP, South Texas Expansion, Pomelo Connector, LLC, Pomelo Connector Pipeline",TX,,,14.0,800.0,21800.0
+2018,2018-02-15,CP17-46,"Southern Natural Gas Company, L.L.C., Fairburn Expansion Project",GA,2017-02-03,,26.2,343.16,18000.0
+2018,2018-02-15,CP17-257,"WBI Energy Transmission, Inc., Valley Expansion Project","MN, ND",2017-04-26,,37.3,40.9,3000.0
+2018,2018-01-23,CP17-15,"Dominion Energy Cove Point LNG, LP, Eastern Market Access","MD, VA",2016-11-15,,0.0,294.0,31370.0
+2018,2018-01-19,CP15-558,"PennEast Pipeline Company, LLC , Penn East Pipeline","NJ, PA",2015-09-25,,118.1,1107.0,47700.0
+2018,2018-01-18,CP17-58,"Transcontinental Gas Pipe Line Company, LLC, St. James Supply Project",LA,2017-02-06,,0.72,161.5,0.0
+2017,2017-12-29,CP16-357 CP16-361,"Columbia Gas Transmission, LLC, Columbia Gulf Transmission, LLC, Mountaineer/Gulf Xpress","WV, KY, MS, TN",2016-04-29,,170.1,3560.0,485700.0
+2017,2017-12-15,CP16-496,"Tennessee Gas Pipeline Company, L.L.C. , Lone Star Project",TX,2016-08-19,,0.0,300.0,31415.0
+2017,2017-11-29,CP16-486,"Millennium Pipeline Company, L.L.C., Eastern System Upgrade",NY,2016-07-29,,7.8,223.0,44800.0
+2017,2017-11-28,CP17-464,"Rover Pipeline LLC, Majorsville Compressor 3",WV,2017-05-17,,0.0,100.0,3550.0
+2017,2017-11-21,CP16-494,"Transcontinental Gas Pipe Line Company, LLC, Gulf Connector Expansion",TX,2016-08-16,,0.0,475.0,30650.0
+2017,2017-11-20,CP17-22,"Kinder Morgan Louisiana Pipeline LLC, Sabine Pass Expansion",LA,2016-12-13,,1.57,600.0,47700.0
+2017,2017-11-17,CP16-38,"Columbia Gas Transmission, LLC, WB Xpress","VA, WV",2015-12-30,,29.2,1300.0,186383.0
+2017,2017-11-08,CP16-488,"Natural Gas Pipeline Company of America LLC, Gulf Coast Expansion Project",TX,2016-08-01,,0.76,460.0,15900.0
+2017,2017-11-02,CP17-9,"ANR Pipeline Company, Wisconsin South Expansion","IL, WI",2016-11-03,,0.54,230.95,6130.0
+2017,2017-10-23,CP17-19,"Valley Crossing Pipeline, LLC., Border Crossing Project",TX,2016-11-21,,0.19,2600.0,0.0
+2017,2017-10-23,CP17-019-000,"Valley Crossing Pipeline, LLC Border Crossing Project",TX,2016-11-21,,0.19,2600.0,0.0
+2017,2017-10-13,CP15-554,"Atlantic Coast Pipeline, LLC (PF15-6) Atlantic Coast Pipeline Project","NC, VA, WV",2014-10-31,,564.1,1500.0,117545.0
+2017,2017-10-13,CP15-554,"Atlantic Coast Pipeline, LLC, Atlantic Coast Pipeline and Supply Header Projects, Atlantic-Piedmont Capacity Lease","NC, VA, WV",2015-09-18,,35.6,0.0,12800.0
+2017,2017-10-13,CP16-10 CP16-13,"Mountain Valley Pipeline LLC, Equitrans, L.P. Mountain Valley, and Equitrans Expansion","VA, WV PA, WV",2015-10-23,,308.87,2600.0,202900.0
+2017,2017-10-06,CP16-478,"Gulf South Pipeline Company, LP, St. Charles Parish Expansion",LA,2016-07-11,,0.17,133.33,5000.0
+2017,2017-10-06,CP16-478-000,"Gulf South Pipeline Company, LP St. Charles Parish Expansion Project",LA,2016-07-11,,0.17,133.33,5000.0
+2017,2017-10-04,CP17-28,"Eastern Shore Natural Gas Company, 2017 Expansion","DE, PA, MD",2016-12-30,,39.6,61.16,3750.0
+2017,2017-09-06,CP16-493-000,"Columbia Gas Transmission, LLC Central Virginia Connector Project",VA,2016-08-12,,0.12,45.0,2080.0
+2017,2017-09-06,CP16-493,"Columbia Gas Transmission, LLC , Central Virginia Connector",VA,2016-08-12,,0.12,45.0,2080.0
+2017,2017-08-25,CP16-22 CP16-23,"NEXUS Gas Transmission, LLC, Texas Eastern Transmission, LP, Nexus Project","MI, OH OH",2015-11-20,,260.64,2450.16,158200.0
+2017,2017-07-03,CP16-473-000,"Texas Eastern Transmission, LP Bayway Lateral Project",NJ,2016-06-29,,0.44,300.0,0.0
+2017,2017-05-24,CP17-062-000,"Gulf South Pipeline Company, LP",TX,2017-02-22,,0.0,23.5,4734.0
+2017,2017-04-04,CP16-474-000,"High Point Gas Transmission, LLC Abandonment by Sale",LA,2016-07-01,,,,
+2017,2017-02-03,CP15-115,"National Fuel Gas Supply Corp/Empire Pipeline, Inc. (PF14-18) Northern Access 2016 Project","NY, PA",2015-03-17,,99.8,497.0,27564.0
+2017,2017-02-03,CP15-138,"Transcontinental Gas Pipe Line Co., LLC (PF14-8) Atlantic Sunrise Project","MD, NC, PA, SC, VA",2015-03-31,,196.5,1700.0,132000.0
+2017,2017-02-02,CP16-4-000,"Tennessee Gas Pipeline Company, L.L.C The Orion Project.",PA,2015-10-09,,12.91,135.0,0.0
+2017,2017-02-02,CP15-93,Rover Pipeline LLC (PF14-14 ) Rover Pipeline Project (see Panhandle/CP15-94 and Trunkline/CP15-96),"OH, PA, WV",2015-02-20,,511.5,3250.0,213420.0
+2017,2017-02-02,CP15-94,"Panhandle Eastern Pipe Line Company, LP Panhandle Backhaul Project (see Rover/CP15-93; Trunkline/CP15-96)","IN, IL, MI, OH",2015-02-23,,0.0,750.0,0.0
+2017,2017-02-02,CP15-96,"Trunkline Gas Company, LLC Trunkline Backhaul Project (see Rover/CP15-93; Panhandle/CP15-94)","IL, MS, TN",2015-02-23,,0.0,750.0,0.0
+2017,2017-02-02,CP16-4,"Tennessee Gas Pipeline Company, L.L.C. Orion Project",PA,2015-10-09,,12.9,135.0,0.0
+2017,2017-02-02,CP16-98,"Dominion Carolina Gas Transmission, LLC (PF15-29) Transco to Charleston Project",SC,2016-03-09,,60.0,80.0,7600.0
+2017,2017-01-31,CP16-472,Northern Natural Gas Company (PF15-33) Northern Lights 2017 Expansion,MN,2016-06-24,,4.8,75.9,15900.0
+2017,2017-01-25,CP16-9,"Algonquin Gas Transmission, LLC & Maritimes & Northeast Pipeline, L.L.C. (PF15-12 ) Atlantic Bridge Project","CT, MA, NY",2015-10-22,,6.3,239.0,26500.0
+2017,2017-01-19,CP15-514,"Columbia Gas Transmission, LLC (PF14-23) Leach Xpress Project","OH, PA, WV",2015-06-08,,160.7,1530.0,143800.0
+2017,2017-01-19,CP15-539,"Columbia Gulf Transmission, LLC Rayne Express Expansion",KY,2015-07-29,,0.0,621.0,51800.0
+2016,2016-12-30,CP15-520,"Tennessee Gas Pipeline Company, L.L.C. Triad Expansion Project",PA,2015-06-19,,7.0,180.0,0.0
+2016,2016-12-21,CP14-518,Golden Pass Pipeline LLC (PF13-14),TX,2014-07-07,,3.0,2500.0,121750.0
+2016,2016-12-21,CP16-3,"Texas Eastern Transmission, LP (PF15-17) Access South/Adair Southwest/Lebanon Extension","KY, OH, MS",2015-10-08,,15.8,622.0,16875.0
+2016,2016-12-15,CP16-12,"Tennessee Gas PipelineCompany, L.L.C. Southwest Louisiana Supply Project",LA,2015-10-26,,3.8,295.0,18400.0
+2016,2016-11-09,CP16-17,"Millennium Pipeline Company, L.L.C. (PF15-23) Valley Lateral Project",NY,2015-11-13,,7.8,130.0,0.0
+2016,2016-09-07,CP16-27,Paulsboro Natural Gas Company LLC,PA,2015-12-01,,2.6,20.0,0.0
+2016,2016-09-06,CP15-148,"Tennessee Gas Pipeline Company, L.L.C. Susquehanna West Project",PA,2015-04-02,,8.1,145.0,4500.0
+2016,2016-09-06,CP15-77,"Tennessee Gas Pipeline Company, L.L.C. Broad Run Expansion Project","KY, TN. WV",2015-01-30,,0.0,200.0,130021.0
+2016,2016-08-29,CP15-492,"Dominion Transmission, Inc. Leidy South Project","MD, PA, VA",2015-05-15,,0.2,155.0,45835.0
+2016,2016-08-03,CP15-117,"Transcontinental Gas Pipe Line Co., LLC (PF14-10) Dalton Expansion Project","GA, NC, VA",2015-03-19,,115.0,448.0,21830.0
+2016,2016-07-21,CP15-18-000;001,Eastern Shore Natural Gas Company White Oak Mainline Expansion Project,PA,2014-11-21,,5.4,45.0,3550.0
+2016,2016-07-07,CP15-118,"Transcontinental Gas Pipe Line Company, LLC Virginia Southside Expansion Project II","NC, SC, VA",2015-03-23,,4.3,250.0,46830.0
+2016,2016-07-07,CP15-527,"Transcontinental Gas Pipe Line Company, LLC NY Bay Expansion Project","NJ, NY, PA",2015-07-08,,0.2,115.0,15640.0
+2016,2016-06-20,CP15-517,"Gulf South Pipeline Company, LP (PF15-4) Coastal Bend Header Project",TX,2014-10-30,,66.0,1420.0,136445.0
+2016,2016-06-02,CP15-504,"Dominion Carolina Gas Transmission, LLC Columbia to Eastover Project",SC,2015-05-29,,28.0,18.0,0.0
+2016,2016-06-01,CP14-115,"Elba Express Company, L.L.C. (PF13-3) see Elba Liquefaction/Southern LNG (CP14-103)",GA,2014-03-21,,0.0,769.0,126300.0
+2016,2016-06-01,CP14-493,"Southern Natural Gas Company, L.L.C. Zone 3 Expansion Project","AL, GA",2014-05-30,,3.3,235.0,8700.0
+2016,2016-06-01,CP16-35,"First Midstream, LLC",PA,2015-12-18,,16.6,152.0,0.0
+2016,2016-05-19,CP15-503,"Comanche Trail Pipeline, LLC San Elizario Crossing Project",TX,2015-05-29,,0.2,1100.0,0.0
+2016,2016-05-05,CP15-500,"Trans-Pecos Pipeline, LLC Presidio Crossing Project",TX,2015-05-28,,0.2,1300.0,0.0
+2016,2016-04-29,CP15-525,"UGI Sunbury, LLC (PF15-9) Sunbury Pipeline Project",PA,2015-07-01,,34.4,200.0,0.0
+2016,2016-04-28,CP14-497,"Dominion Transmission, Inc. New Market Project",NY,2014-06-02,,0.0,112.0,33023.0
+2016,2016-04-15,CP14-511,Kinder Morgan Louisiana Pipeline LLC Lake Charles Expansion Proj (see Magnolia LNG CP14-347),LA,2014-06-30,,1.3,1400.0,64000.0
+2016,2016-04-11,CP15-8,Northwest Pipeline LLC Kalama Lateral Project,WA,2014-10-27,,3.1,320.0,0.0
+2016,2016-04-07,CP15-102,Rockies Express Pipeline LLC Seneca Lateral Facilities Section 311 Conversion,OH,2015-03-02,,14.7,600.0,15980.0
+2016,2016-04-07,CP15-89,"Transcontinental Gas Pipe Line Company, LLC Garden State Expansion Project",NJ,2015-02-18,,0.0,180.0,50500.0
+2016,2016-03-30,CP15-144,"Florida Gas Transmission Company, LLC Jacksonville Expansion Project",FL,2015-03-31,,8.7,15.0,5000.0
+2016,2016-03-30,CP15-493,"El Paso Natural Gas Company, L.L.C. Monument 90 Presidential Permit",AZ,2015-05-19,,0.0,42.6,0.0
+2016,2016-03-24,CP15-513,"Texas Gas Transmission, LLC Northern Supply Access Project","IN, KY, LA, OH, TN",2015-06-05,,0.0,384.0,33565.0
+2016,2016-03-17,CP15-505,Natural Gas Pipeline Company of America LLC Chicago Market Expansion Project,IL,2015-06-01,,0.0,238.0,30000.0
+2016,2016-03-11,CP14-529,"Tennessee Gas Pipeline Company, L.L.C. Connecticut Expansion Project","CT, MA, NY",2014-07-31,,13.3,72.1,0.0
+2016,2016-02-25,CP15-137,Rockies Express Pipeline LLC REX Zone 3 Capacity Enhancement Project,"IN, OH",2015-03-31,,0.0,800.0,156657.0
+2016,2016-02-02,CP14-554,"Florida Southeast Connection, LLC (PF14-2) FL SE Conn Proj (see Sabal Tr, Tran/Hillabee)",FL,2014-09-26,,126.0,640.0,0.0
+2016,2016-02-02,CP15-16,"Transcontinental Gas Pipe Line Co., LLC (PF14-6) Hillabee Expansion Proj (see Sabal Trail, FL SE Con)",AL,2014-11-04,,43.5,1131.7,88500.0
+2016,2016-02-02,CP15-17,"Sabal Trail Transmission LLC (PF14-1) SE Mkt P/L Proj (see FL SE Conn,Tran/Hillabee)","AL, FL, GA",2014-11-21,,516.2,1075.0,209900.0
+2016,2016-01-21,CP15-105,"Texas Gas Transmission, LLC Western Kentucky Lateral Project",KY,2015-03-04,,22.5,230.0,0.0
+2015,2015-12-30,CP15-41-000;001,"Equitrans, L.P. (PF14-13) Ohio Valley Connector Project","OH, WV",2014-12-30,,36.9,850.0,36000.0
+2015,2015-12-30,CP15-7,"Dominion Transmission, Inc. Monroe to Cornwall Project",WV,2014-10-22,,0.0,205.0,12552.0
+2015,2015-12-30,CP15-87,"Columbia Gas Transmission, LLC Utica Access Project",WV,2015-02-12,,5.0,205.0,0.0
+2015,2015-12-17,CP14-119,"Trunkline Gas Company, LLC (PF12-8) Pipeline Modification Project (see Lake Charles LNG Company, LLC/CP14-120)","AR, LA, MS",2014-03-25,,17.9,3100.0,119075.0
+2015,2015-12-17,CP15-523,"American Midstream (Midla), LLC Natchez Pipeline Project","LA, MS",2015-06-29,,52.5,48.3,0.0
+2015,2015-12-17,CP15-90,"Texas Eastern Transmission, LP Gulf Markets Expansion Project","KY, LA, MS, OH, TN, TX",2015-02-19,,0.0,650.0,17780.0
+2015,2015-11-19,CP14-555,"Dominion Transmission, Inc. Lebanon West II Project","OH, PA",2014-09-30,,10.1,130.0,10915.0
+2015,2015-10-21,CP15-29,"Transcontinental Gas Pipe Line Company, LLC Gulf Trace Proj (see Sabine Pass Liq/LNG/CP15-29)",LA,2014-12-15,,7.0,1200.0,64000.0
+2015,2015-10-20,CP15-24,"Dominion Cove Point LNG, LP Keys Energy Project","MD, VA",2014-12-03,,0.0,107.0,6000.0
+2015,2015-10-20,CP15-22,"Dominion Cove Point LNG, LP St. Charles Transportation Project","MD, VA",2014-12-03,,0.0,132.0,7000.0
+2015,2015-10-15,CP15-161,"Roadrunner Gas Transmission, LLC",TX,2015-04-09,,0.2,875.0,0.0
+2015,2015-09-17,CP15-109,"Columbia Gulf Transmission, LLC (PF14-16)",LA,2015-03-16,,34.1,800.0,12260.0
+2015,2015-08-28,CP14-553,"Texas Gas Transmission, LLC Ohio-Louisiana Access Project",LA,2014-09-25,,0.0,626.0,10915.0
+2015,2015-08-19,CP14-496,"Dominion Transmission, Inc, Clarington Project","OH, WV",2014-06-02,,0.2,250.0,16133.0
+2015,2015-07-24,CP15-104,"DBM Pipeline, LLC Ramsey Residue Line",TX,2015-03-03,,9.0,275.0,0.0
+2015,2015-05-14,CP14-522,"Algonquin Gas Transmission, LLC (PF14-5) Salem Lateral Project",MA,2014-07-01,,1.2,115.0,0.0
+2015,2015-05-14,CP14-513,"Impulsora Pipeline, LLC",TX,2014-07-01,,1.2,1120.0,0.0
+2015,2015-05-14,CP14-509 CP14-504,Paiute Pipeline Company (PF14-4) 2015 Elko Area Expansion Project,NV,2014-06-27,,35.2,22.0,0.0
+2015,2015-04-06,CP13-553,"Cheniere Creole Trail Pipeline, L.P. (PF13-8) Liquefaction Exp and P/L Ext and Exp Proj(see Sab(CP13-552)",LA,2013-09-30,,104.3,1500.0,53000.0
+2015,2015-03-23,CP15-70,Regency Field Services LLC Beaver Residue Line (acquisition),OK,2015-01-23,,12.5,100.0,0.0
+2015,2015-03-19,CP14-504,"Transcontinental Gas Pipe Line Co., LLC (PF14-3) Rock Springs Expansion Project","MD, PA",2014-06-23,,11.2,192.0,4000.0
+2015,2015-03-10,CP14-112,"Empire Pipeline, Inc./Natnl Fuel Gas Corp(PF13-12) Tuscarora Lateral Project (see stge part)","NY, PA",2014-03-18,,17.1,55.0,1384.0
+2015,2015-03-03,CP14-96,"Algonquin Gas Transmission, LLC (PF13-16) Algonquin Incremental Market (AIM) Project","CT, MA, NY, RI",2014-02-28,,37.6,342.0,81620.0
+2015,2015-03-02,CP14-70,National Fuel Gas Supply Corporation West Side Expansion and Modernization Project,PA,2014-02-06,,23.0,175.0,3550.0
+2015,2015-02-27,CP14-100,National Fuel Gas Supply Corporation LLC Northern Access 2015 Project,NY,2014-03-07,,0.0,140.0,23100.0
+2015,2015-02-27,CP14-498,Rockies Express Pipeline LLC Zone 3 East-to-West Project,"IL, IN, OH",2014-06-10,,0.2,1200.0,0.0
+2015,2015-02-27,CP14-88,"Tennessee Gas Pipeline Company, L.L.C. Niagara Expansion Project","NY, PA",2014-02-21,,3.1,158.0,0.0
+2015,2015-02-19,CP14-97,Carolina Gas Transmission Corporation,SC,2014-02-28,,0.2,45.0,9500.0
+2014,2014-12-30,CP12-508,"Cheniere Corpus Christi Pipeline, LP (PF12-3)",TX,2012-08-31,,23.0,2250.0,53260.0
+2014,2014-12-18,CP13-551,"Transcontinental Gas Pipe Line Co., LLC (PF13-5) Leidy Southeast Expansion Project","MD, NC,NJ, PA, VA",2013-09-30,,30.0,525.0,71900.0
+2014,2014-12-18,CP14-104,"Texas Eastern Transmission, LP U2GC Project (Uniontown to Gas City Project)","IN, OH, PA",2014-03-11,,0.0,425.0,0.0
+2014,2014-12-18,CP14-17,"Columbia Gas Transmission, LLC (PF13-7) East Side Expansion Project","MD, NJ, NY, PA",2013-11-01,,19.0,312.0,31004.0
+2014,2014-12-02,CP13-499,"Constitution Pipeline Company, LLC (PF12-9)","NY, PA",2013-06-13,,124.0,650.0,0.0
+2014,2014-12-02,CP13-502,"Iroquois Gas Transmission System, LP (PF12-9) (see Constitution P/L/CP13-499)",NY,2013-06-13,,,0.0,21800.0
+2014,2014-12-02,CP14-514,ANR Pipeline Company Sulphur Springs Compressor Project,IN,2014-07-02,,0.0,133.6,10915.0
+2014,2014-12-02,CP14-68,"Texas Eastern Transmission, LP (PF13-15) OPEN (Ohio Pipeline Energy Network) Project",OH,2014-01-31,,75.8,550.0,18800.0
+2014,2014-10-30,CP14-21,"Florida Gas Transmission Company, LLC Pompano Compressor Station 21.5 Project",FL,2013-11-15,,1.2,25.0,22000.0
+2014,2014-10-09,CP14-101,"City of Clarksville, Tennessee (PF13-17)","KY, TN",2014-03-07,,20.8,52.0,0.0
+2014,2014-10-09,CP14-123,Questar Overthrust Pipeline Company Jurisdictional Tap Line (JTL) Project,WY,2014-03-26,,2.5,60.0,0.0
+2014,2014-09-29,CP13-113,"Dominion Cove Point LNG, LP (PF12-16) Cove Point Liquefaction Project (see LNG proj)",VA,2013-04-01,,0.0,860.0,62500.0
+2014,2014-08-22,CP14-99,"Columbia Gas Transmission, LLC",PA,2014-03-06,,3.4,15.7,0.0
+2014,2014-08-14,CP14-87,"Southeast Supply Header, LLC SESH Expansion Project",LA,2014-02-20,,0.8,45.0,8000.0
+2014,2014-08-11,CP14-18,"Transcontinental Gas Pipe Line Company, LLC Woodbridge Delivery Lateral",NJ,2013-11-07,,2.4,264.0,0.0
+2014,2014-06-19,CP13-27,"Cameron Interstate Pipeline, LLC (PF12-12) Cameron Interstate Pipeline Expansion Project",LA,2012-12-14,,21.0,2330.0,56820.0
+2014,2014-06-06,CP13-73; 74,Sierrita Gas Pipeline LLC (PF12-11) Sierrita Pipeline Project,AZ,2013-02-07,,60.9,200.8,0.0
+2014,2014-05-08,CP13-132,"Transcontinental Gas Pipe Line Company, LLC Northeast Connector Project","NJ, PA",2013-04-09,,0.0,100.0,16940.0
+2014,2014-05-08,CP13-36,"Transcontinental Gas Pipe Line Co., LLC (PF09-8) Rockaway Delivery Lateral Project",NY,2013-01-07,,3.2,647.0,0.0
+2014,2014-04-17,CP13-523,"Transcontinental Gas Pipe Line Company, LLC Mobile Bay South III Expansion Project",AL,2013-07-18,,0.0,225.0,21500.0
+2014,2014-04-11,CP13-547,"Equitrans, L.P. Jefferson Compressor Station Expansion Project",PA,2013-09-16,,0.0,600.0,12913.0
+2014,2014-03-20,CP14-13,Houston Pipe Line Company LP Border Crossing Project,TX,2013-10-28,,0.1,140.0,0.0
+2013,2013-12-27,CP13-509,"DCP Midstream, LP Lucerne Residue Pipeline",CO,2013-07-01,,7.6,230.0,0.0
+2013,2013-12-19,CP13-477,"Columbia Gas Transmission, LLC Smithfield III Expansion Project (see CP13-478)","PA, WV",2013-05-10,,0.0,444.0,25000.0
+2013,2013-11-27,CP13-498,Eastern Shore Natural Gas Company White Oak Lateral Project,DE,2013-06-13,,5.5,55.2,0.0
+2013,2013-11-21,CP13-30,"Transcontinental Gas Pipe Line Co., LLC (PF12-15) Virginia Southside Expansion Project","NC, NJ, VA",2012-05-25,,98.0,270.0,21830.0
+2013,2013-11-18,CP13-96,"Gulf South Pipeline Company, LP (PF12-21) Southeast Market Expansion Project","AL, MS",2013-03-08,,70.0,510.5,34215.0
+2013,2013-11-08,CP13-482,"Net Mexico Pipeline Partners, LLC Net Mexico Border Crossing",TX,2013-05-20,,0.3,2100.0,0.0
+2013,2013-10-01,CP13-14,"Millennium Pipeline Company, L.L.C. (PF12-10) Hancock Compressor Project",NY,2012-11-01,,0.1,222.5,15900.0
+2013,2013-09-19,CP13-3,Tennessee Gas Pipeline Company Rose Lake Expansion Project,PA,2012-10-10,,0.0,230.0,25291.0
+2013,2013-09-12,CP13-64,"Gulf Crossing Pipeline Company, LLC Panda Power Lateral Project",TX,2013-02-01,,16.5,125.0,0.0
+2013,2013-09-03,CP13-13,"Dominion Transmission, Inc. Natrium to Market Project",PA,2012-11-01,,0.0,185.0,7700.0
+2013,2013-05-24,CP12-516,Discovery Gas Transmission LLC Junction Platform Project,LA,2012-09-07,,19.5,405.0,2.0
+2013,2013-03-20,CP12-496,"Colorado Interstate Gas Company, L.L.C. High Plains 2013 Expansion Proj/ Lancaster Lateral",CO,2012-08-07,,7.8,225.0,0.0
+2013,2013-03-14,CP12-494,Gas Transmission Northwest LLC (PF11-5) Carty Lateral Project,OR,2012-07-31,,24.3,175.0,0.0
+2013,2013-03-08,CP12-20,"Dominion Transmission, Inc. Sabinsville to Morrisville Project",PA,2011-11-21,,3.6,92.0,0.0
+2013,2013-03-08,CP12-19,"Dominion Transmission, Inc. Tioga Area Expansion Project","NY, PA",2011-11-21,,15.3,270.0,0.0
+2013,2013-02-21,CP12-351,Cheniere Creole Trail Pipeline Company Creole Trail Pipeline Expansion Project,LA,2012-04-30,,0.0,1530.0,53125.0
+2012,,ONSHORE,,,,,,,
+2012,2012-12-20,CP12-72,"Dominion Transmission, Inc. (PF11-9) Allegheny Storage Project (see stge docket)","MD, OH, PA",2012-02-17,,3.1,125.0,19550.0
+2012,2012-12-12,CP12-520,"Gulf Shore Energy Partners, LP (see CP13-78)",TX,2012-09-11,,0.0,100.0,2180.0
+2012,2012-11-02,CP12-30,"Transcontinental Gas Supply Co., LLC (PF11-4) Northeast Supply Link Expansion","NJ, NY, PA",2011-12-14,,12.5,250.0,41000.0
+2012,2012-10-12,CP12-6,El Paso Natural Gas Company Willcox Lateral 2013 Expansion (see CP12-7),AZ,2011-10-11,,0.1,185.0,0.0
+2012,2012-09-28,CP12-468,"Atlas Pipeline Mid-Continent WestTex, LLC Pioneer Natural Resources USA, Inc.",TX,2012-05-30,,10.2,150.0,0.0
+2012,2012-09-20,CP12-50,Alliance Pipeline L.P. (PF11-7) Tioga Lateral Project (see CP13-21),ND,2012-01-25,,79.3,106.5,6000.0
+2012,2012-08-31,CP12-96,El Paso Natural Gas Company Norte Crossing Project,TX,2012-03-22,,0.3,366.0,0.0
+2012,2012-08-09,CP12-28,"Tennessee Gas Pipeline Company, L.L.C. MMP Project",PA,2011-12-09,,7.9,240.0,0.0
+2012,2012-07-17,CP11-515,"Millennium Pipeline Company, L.L.C. Minisink Compressor Project",NY,2011-07-14,,0.2,225.0,12260.0
+2012,2012-06-21,CP12-51,"Bluewater Gas Storage, LLC",MI,2012-01-27,,0.3,300.0,0.0
+2012,2012-05-29,CP11-161,Tennessee Gas Pipeline Company (PF10-23) Northeast Upgrade Project,"NJ, PA",2011-03-31,,39.5,636.0,22310.0
+2012,2012-05-21,CP11-56,"Texas East Tran, LP/Algon Gas Tran, LLC(PF10-17) NJ-NY Expansion Project","NJ, NY",2010-12-20,,20.3,800.0,0.0
+2012,2012-05-17,CP11-547,Natural Gas Pipeline Company of America LLC (see storage part of docket),IL,2011-09-20,,0.0,100.0,22000.0
+2012,2012-03-29,CP11-512,National Fuel Gas Supply Corporation Line N 2012 Expansion Project,PA,2011-07-08,,4.8,163.0,20620.0
+2012,2012-03-20,CP11-490,"Columbia Gas Transmission, LLC","MD, VA, WV",2011-05-20,,2.5,246.0,0.0
+2012,2012-02-06,CP11-549,"DCP Midstream, LP LaSalle Residue Line Project",CO,2011-09-23,,11.0,230.0,0.0
+2011,2011-11-17,CP11-67,"Texas Eastern Transmission, LP (PF10-21) TEAM 2012 Expansion Project","OH, PA",2011-01-25,,17.8,190.0,20720.0
+2011,2011-11-14,CP10-480,"Central New York Oil & Gas Company, LLC MARC I Project",PA,2010-08-09,,39.0,550.0,31660.0
+2011,2011-10-20,CP11-128,National Fuel Gas Supply Corp. (see CP11-133/Tn) Northern Access Expansion Project,"NY, PA",2011-03-07,,0.0,320.0,14210.0
+2011,2011-09-15,CP11-41,"Dominion Transmission, Inc. Ellisburg to Craigs Project (see CP11-30)","NY, PA",2010-11-19,,0.5,150.0,10800.0
+2011,2011-09-15,CP11-30,Tennessee Gas Pipeline Company Northeast Supply Diversification Project (NSD) (see CP11-41),"NY, PA",2010-11-12,,6.8,250.0,0.0
+2011,2011-08-25,CP11-18,"Transcontinental Gas Pipe Line Co., LLC (PF10-13) Mid-South Expansion Project","AL, GA, NC",2009-03-02,,22.6,225.0,47780.0
+2011,2011-08-24,CP11-39,"Dominion Transmission, Inc. Northeast Expansion Project",PA,2010-11-18,,0.0,200.0,32440.0
+2011,2011-07-21,CP11-68,"Equitrans, L.P. (PF10-19) Sunrise Project","PA, WV",2011-01-27,,47.0,313.6,14205.0
+2011,2011-07-01,CP11-31,Transcontinental Gas Pipe Line Co. LLC (PF10-16) Mid-Atlantic Connector Expansion Project,VA,2010-11-12,,2.8,142.0,18950.0
+2011,2011-06-16,CP10-448,"Dominion Transmission, Inc. (PF09-15) Appalachian Gateway Project","PA, WV",2010-06-01,,107.4,484.3,17965.0
+2011,2011-05-19,CP10-493,"Empire Pipeline, Inc. (PF10-5) Tioga County Extension Project","NY, PA",2010-08-26,,16.4,350.0,0.0
+2011,2011-05-04,CP11-25,Questar Pipeline Company (PF10-7) ML 104 Extension Project,UT,2010-11-10,,24.6,160.0,0.0
+2011,2011-02-03,CP10-459,"ETC Tiger Pipeline, LLC ETC Tiger Pipeline Expansion Project",LA,2010-06-15,,20.5,400.0,30565.0
+2011,2011-01-20,CP10-194,"Central New York Oil & Gas Company, LLC","NY, PA",2010-04-27,,0.0,288.0,28700.0
+2010,2010-12-16,CP10-471,"Texas Eastern Transmission, LP Hot Spring Lateral Project",AR,2010-07-15,,8.4,112.0,0.0
+2010,2010-12-16,CP10-458,National Fuel Gas Supply Corporation (PF10-1) Line N Compressor Installation Proj (see CP10-457),PA,2010-06-11,,1.9,150.0,4740.0
+2010,2010-11-22,CP10-468,Northern Border Pipeline Company (PF10-2) Princeton Lateral Project,IL,2010-07-02,,8.6,120.0,0.0
+2010,2010-10-25,CP10-89,"East Tennessee Natural Gas, LLC (PF09-13) Northeastern Tennessee Proj (NET Proj)","VA, TN",2010-03-08,,28.1,150.0,0.0
+2010,2010-09-16,CP10-14,Kern River Gas Transmission Co (PF09-7) Apex Expansion Project,"NV, UT, WY",2009-11-02,,28.0,266.0,78000.0
+2010,2010-08-31,CP10-3,Questar Overthrust Pipeline Company (PF09-6) Main Line (ML) 133 Loop Expansion Project,WY,2009-10-13,,43.3,800.0,0.0
+2010,2010-07-26,CP10-21,Transcontinental Gas Pipe Line Corporation Mobile Bay South II Expansion Project,AL,2009-11-16,,0.0,380.0,8180.0
+2010,2010-07-15,CP09-455 (PF08-31),Florida Gas Transmission Co Mobile Bay Lateral Extension Proj(see Transco CP09-456),AL,2009-08-14,,8.8,342.6,0.0
+2010,2010-07-15,CP09-456 (PF08-32),Transcon Gas Pipe Line Cp/FGT Co Pascagoula Expansion Proj (see FGT/ CP09-455),"AL, MS",2009-08-14,,15.5,810.0,0.0
+2010,2010-06-25,CP10-13,Wyoming Interstate Company 2010 System Enhancement Project,WY,2009-11-04,,2.4,285.0,0.0
+2010,2010-05-14,CP09-444 (PF09-1),Tennessee Gas Pipeline Company / Line 300 Expansion,"NJ, PA",2009-07-17,,128.7,350.0,59158.0
+2010,2010-04-29,CP09-464,Colorado Interstate Gas Company / Raton 2010 Expansion Project,CO,2009-09-10,,118.6,130.0,0.0
+2010,2010-04-09,CP09-161 (PF08-23),Bison Pipeline LLC / Bison Pipeline Project,"MT, ND, WY",2009-04-20,,302.0,477.0,4700.0
+2010,2010-04-07,CP09-460 (PF09-9),"ETC Tiger Pipeline, LLC / Tiger Pipeline Project","LA, TX",2009-08-31,,175.0,2000.0,119680.0
+2010,2010-04-05,CP09-54 (PF08-9),"Ruby Pipeline, LLC /Ruby Pipeline Project","NV, OR, UT, WY",2009-01-27,,677.8,1456.0,157161.0
+2010,2010-03-26,CP09-449,"Wyoming Interstate Company, Ltd. Diamond Mountain Compressor Station Proj",UT,2009-07-29,,0.0,180.0,20604.0
+2010,2010-01-08,CP09-417,Transcontinental Gas Pipe Line Co. LLC Bayonne Delivery Lateral Project,NJ,2009-05-22,,0.8,250.0,0.0
+2010,2010-01-06,CP09-420,"Gulf South Pipeline Company, LP Haynesville/Perryville Expansion Project",LA,2009-05-22,,0.8,556.0,49471.0
+2010,2010-01-05,"CP08-420, et al.","Algonquin Gas Transmission, LLC, Hubline/East to West Project","NJ, CT",2008-06-09,,2.6,281.5,
+2009,2009-12-17,CP09-433,"Fayetteville Express Pipeline LLC, Fayetteville Express Pipeline","AR, MS",2009-06-15,,184.8,2000.0,71645.0
+2009,2009-12-03,CP07-191,Port Dolphin Energy LLC/Port Dolphin Project,FL,2007-04-25,,3.93,1200.0,0.0
+2009,2009-11-19,CP09-17,"Florida Gas Transmission Company, LLC/Phase VIII Expansion Project","FL,AL",2008-10-31,,483.2,820.0,213600.0
+2009,2009-11-19,CP09-415 (PF08-30),Northwest Pipeline GP Sundance Trail Expansion Project,"CO, WY",2009-05-20,,15.5,150.0,10310.0
+2009,2009-11-19,CP09-68,"Texas Eastern Transmission, LP/TEMAX and TIME III Projects",PA,2009-02-27,,62.0,455.0,84433.0
+2009,2009-10-28,CP09-237,"Transcontinental Gas Pipe Line Co., LLC Delta Lateral Project",PA,2009-04-30,,3.4,208.8,0.0
+2009,2009-10-06,CP09-18,"Dominion Transmission, Inc. Dominion Hub III Project","PA, WV",2008-10-31,,9.4,224.3,0.0
+2009,2009-09-17,CP09-56,Midcontinent Express Pipeline LLC,"LA, MS, TX",2009-01-29,,0.0,300.0,32720.0
+2009,2009-09-03,CP09-57,"Transcontinental Gas Pipe Line Co., LLC 85 North Expansion Project","AL, GA",2009-01-30,,22.0,308.5,63925.0
+2009,2009-08-27,CP09-36 and CP09-40,"Southern Natural Gas Company, et al./South System Expansion III Project","GA, MS, AL",2008-12-15,,81.1,735.0,42962.0
+2009,2009-08-03,CP09-76(PF06-34),Questar Overthrust Pipeline Co. Overthrust Compression Expansion Project,WY,2009-03-05,,0.0,300.0,32000.0
+2009,2009-07-16,CP09-58,Rockies Express Pipeline LLC,"CO, WY",2009-02-03,,0.0,200.0,38000.0
+2009,2009-06-18,CP09-47,Oasis Pipeline LP and Oasis Pipeline Co. TX LP Clint Export Project,TX,2009-01-14,,0.3,600.0,0.0
+2009,2009-06-04,CP08-429,Kern River Gas Transmission Company 2010 Expansion Project,"CA, WY",2008-06-20,,0.0,145.0,20500.0
+2009,2009-05-13,CP09-11 (PF08-12),Northern Natural Gas Company Northern Lights 2009/10 Zone EF Exp Proj,MN,2008-10-17,,52.2,136.0,15000.0
+2009,2009-05-07,CP08-476,Transcontinental Gas Pipe Line Co. LLC Mobile Bay South Expansion Project,AL,2008-09-18,,0.5,253.5,9470.0
+2009,2009-04-27,CP09-29,CenterPoint Energy Gas Transmission Co.,LA,2008-12-05,,0.0,274.0,30000.0
+2009,2009-04-16,CP08-467,"Texas Gas Transmission, LLC Fayetteville Shale Compression Project","AR, MS",2008-09-02,,0.0,2300.0,39990.0
+2009,2009-04-02,CP08-477 (PF08-8),Northwest Pipeline GP Colorado Hub Connection Project,CO,2008-09-24,,27.4,582.0,0.0
+2009,2009-02-11,CP08-256,"Algonquin Gas Transmission, LLC J-2 Loop Project",MA,2008-04-30,,2.3,140.0,0.0
+2009,2009-02-05,CP08-462,"Algonquin Gas Transmission, LLCKleen Energy Lateral",CT,2008-08-15,,1.1,131.0,0.0
+2009,2009-01-15,"CP07-62, et al","AES Sparrows Point, LLC and Mid-Atlantic Express, LLC/Sparrows Point Project","MD, PA",2007-01-08,,88.0,1500.0,0.0
+2008,2008-09-18,"CP06-365, et al",Bradwood Landing LLC and Northern Star Energy/Bradwood Landing LNG,"OR, WA",2006-06-05,,36.3,,0.0
+2008,2008-08-14,CP08-31,Transcontinental Gas Pipe Line Corporation/Sentinel Expansion Project,"PA, NJ",2007-12-30,,17.9,,0.0
+2008,2008-07-25,CP08-6,Midcontinent Express Pipeline LLC/Midcontinent,"OK, AL, LA, MS, TX",2007-10-09,,506.0,1532.5,111720.0
+2008,2008-05-30,CP07-208,Rockies Express Pipeline LLC/East,"MO, IL, IN, OH",2007-04-30,,638.0,1800.0,235610.0
+2008,2008-05-02,CP07-417,"Texas Gas Transmission, LLC","MS, AR",2007-07-11,,262.6,1609.0,10609.0
+2008,2008-04-30,CP07-398,"Gulf Crossing Pipeline Company, LLC","TX, OK, LA",2007-06-19,,353.2,1732.0,94136.0
+2008,2008-03-21,CP07-207,Colorado Interstate Gas Company/High Plains Expansion Project,CO,2007-04-27,,164.0,899.0,0.0
+2008,2008-03-20,CP06-54,"Broadwater Energy LLC, Broadwater Project",NY,2007-01-30,,22.0,1000.0,0.0
+2008,2008-03-20,CP07-457,"Iroquouis Gas Transmission System, L.P. 08/09 Expansion Project","NY, CT",2007-09-28,,84.0,200.0,30900.0
+2007,2007-12-14,CP07-8,"Guardian Pipeline, L.L.C. (PF06-21) G-II: Expansion and Extension","IL, WI",2006-10-13,,119.2,537.2,78000.0
+2007,2007-11-15,CP06-459,Transwestern Pipeline Company (PF06-4) Phoenix Expansion-Phoenix P/L / San Juan '08 Exp,"AZ, NM",2006-09-15,,284.0,500.0,0.0
+2007,2007-11-15,CP07-411,"Texas Eastern Transmission, LP Cedar Bayou Lateral Project",TX,2007-06-29,,3.8,360.0,0.0
+2007,2007-10-18,CP07-395,"Wyoming Interstate Company, Ltd. Medicine Bow Expansion Project",WY,2007-06-06,,0.0,330.0,24930.0
+2007,2007-10-02,CP06-61,"North Baja Pipeline, LLC (PF05-14) LNG Expansion Project (Phase I)","AZ, CA",2006-02-07,,125.6,2700.0,0.0
+2007,2007-09-28,CP07-32,Gulf South Pipeline Co. LP (PF06-31) Southeast Expansion Project,"AL, LA, MS",2006-12-11,,110.8,560.0,45080.0
+2007,2007-09-20,CP05-380,"Point Comfort Pipeline Company, L.P. (see Calhoun LNG, L.P./CP05-91)",TX,2005-06-10,,27.6,1000.0,0.0
+2007,2007-09-20,CP06-471,"Elba Express, L.L.C. (see Southern LNG)(PF06-14) Elba III Project (Phase A and B)","GA, SC",2006-09-29,,189.0,1175.0,10000.0
+2007,2007-09-20,CP07-44,"Southeast Supply Header, LLC/SoNat(PF06-28) SESH Project (add CP07-45 for total proj)","LA, MS",2006-12-18,,115.4,140.0,39000.0
+2007,2007-09-20,CP07-45,"Southeast Supply Header, LLC (PF06-28) SESH Project (add CP07-44 for total proj)","AL, MS",2006-12-18,,154.0,1000.0,23650.0
+2007,2007-09-10,CP07-51,"Gulfstream Natural Gas System, L.L.C. (PF06-29) Phase IV Project/HP(add CP07-51 P/L for total)","AL, FL",2006-12-22,,0.0,155.0,45000.0
+2007,2007-09-10,CP07-51,"Gulfstream Natural Gas System, L.L.C. (PF06-29) Phase IV Project/P/L (add CP07-51 HP for total)",FL,2006-12-22,,17.7,0.0,0.0
+2007,2007-07-24,CP07-27,Tuscarora Gas Transmission Company 2008 Expansion Project,CA,2006-11-30,,0.0,40.0,5731.0
+2007,2007-07-17,CP06-455,Kinder Morgan Illinois Pipeline LLC Kinder Morgan Illinois Pipeline Project,IL,2006-09-14,,3.1,360.0,0.0
+2007,2007-07-10,CP07-74,"Sonora Pipeline, LLC (transp LNG) (PF05-15) Burgos Hub Exp/Imp Proj (Mission/Progreso PL)",TX,2007-01-31,,28.9,1000.0,0.0
+2007,2007-07-02,CP07-3,Natural Gas Pipeline Co. of America Louisiana Line Expansion Project,"LA, TX",2006-10-10,,4.4,200.0,35000.0
+2007,2007-06-22,CP06-449,Kinder Morgan Louisiana Pipeline LLC (PF06-16) (see Sabine Pass LNG-CP05-396),LA,2006-09-08,,135.3,3395.0,0.0
+2007,2007-06-18,CP06-446,"Gulf South Pipeline Company, LP (PF06-17; 23) East TX/North LA Exp Loop/MS Exp","LA, MS, TX",2006-09-01,,241.9,1700.0,110604.0
+2007,2007-06-08,CP06-115,"Texas Eastern Transmission, LP TIME II Project","OH, PA",2006-04-04,,31.9,150.0,32000.0
+2007,2007-06-07,CP00-6,"Gulfstream Natural Gas System, L.L.C. Phase III Expansion Project",FL,2006-08-15,,34.3,345.0,0.0
+2007,2007-06-07,CP07-14,"Wyoming Interstate Co., Ltd. (PF06-15) Kanda Lateral and Mainline Expansion Project","UT, WY",2006-10-23,,123.0,556.0,20620.0
+2007,2007-05-17,CP07-41,CenterPoint Energy Gas Transmission Co. Carthage to Perryville Proj/Phase III Exp,"LA, TX",2006-12-15,,0.0,280.0,30000.0
+2007,2007-05-02,CP06-433,Northern Natural Gas Company Palmyra North Expansion (see CP06-403),"IA, KS, NE, SD",2006-08-29,,2.0,44.2,0.0
+2007,2007-04-23,CP06-452,"Trunkline Gas Company, LLC North Texas Expansion/Field Zone Expansion","LA, TX",2006-09-11,,58.5,510.0,27800.0
+2007,2007-04-23,CP07-25,Questar Pipeline Company (PF06-18) Southern System Expansion Project II,UT,2006-11-21,,58.6,175.0,1200.0
+2007,2007-04-19,CP06-354,Rockies Express Pipeline LLC (PF06-3)(KM/Sempra) REX-West Project(see REX-East/CP07-208),"CO, KS, MO, NE, WY",2006-05-31,,718.0,1800.0,176930.0
+2007,2007-04-19,CP06-401,TransColorado Gas Transmission Co. (PF06-20) Blanco-Meeker Expansion Project,"CO, NM",2006-06-23,,0.3,250.0,15390.0
+2007,2007-04-19,CP06-423,Questar Overthrust Pipeline Co. (PF06-19) Wamsutter Expansion Project,WY,2006-07-19,,77.3,750.0,45000.0
+2007,2007-04-16,CP07-28,Southern Natural Gas Company,AL,2006-12-01,,6.8,,0.0
+2007,2007-04-12,CP06-421,Transcontinental Gas Pipe Line Corp (PF06-2) Potomac Expansion Project,VA,2006-07-17,,19.8,165.0,0.0
+2007,2007-03-16,CP05-383,"Algonquin Gas Transmission, LLC",MA,2005-06-13,,16.4,800.0,0.0
+2007,2007-02-21,CP06-335,"Maritimes & Northeast Pipeline, L.L.C. (PF05-17) Phase IV Expansion (II)","MA, ME",2006-05-16,,1.7,418.0,88906.0
+2007,2007-02-21,CP06-403,Northern Natural Gas Company (PF06-7) Northern Lights Expansion Project (see CP06-433),"IA, MN",2006-06-23,,67.2,374.0,0.0
+2007,2007-02-16,CP06-13,"Gulf LNG Pipeline, LLC (LNG Clean Energy Project) (see Gulf LNG Energy, LLC/CP06-12)",MS,2005-10-28,,5.0,1500.0,0.0
+2007,2007-01-11,CP06-34,Transcontinental Gas Pipe Line Corp. Leidy to Long Island Expansion (PF05-6),"NJ, NY, PA",2006-10-20,,0.0,,0.0
+2006,2006-12-21,CP02-31,"Iroquois Gas Transmission System, L.P. (PF06-6) MarketAccess Project","CT, NY",2006-03-29,,0.0,100.0,7700.0
+2006,2006-12-21,CP05-19,Columbia Gas Transmission Corporation,NY,2004-11-02,,8.8,2.6,0.0
+2006,2006-12-21,CP06-5,"Empire Pipeline, Inc. (PF04-16) Empire Connector Project",NY,2005-10-11,,78.0,250.0,20620.0
+2006,2006-12-21,CP06-76,Algonquin Gas Transmission Co. (PF06-5) Ramapo Expansion Project,"CT, NJ, NY",2006-03-01,,4.8,325.0,71810.0
+2006,2006-12-21,CP98-150,"Millennium Pipeline Company, L.P. (Company, L.L.C./CP98-150-008)",NY,2005-08-01,,181.7,525.4,15002.0
+2006,2006-11-15,CP06-275,"Equitrans, L.P. (PF06-12) Big Sandy Pipeline Project",KY,2006-05-10,,69.9,130.0,9000.0
+2006,2006-10-04,CP06-29,Vector Pipeline L.P. 2007 Expansion Project,"IL, MI",2005-11-30,,0.0,245.4,45000.0
+2006,2006-10-04,CP04-400,Golden Pass Pipeline LP (PF06-8) Optimumization Variations (see CP04-400 et al),"LA, TX",2006-03-31,,113.0,100.0,0.0
+2006,2006-10-02,CP06-85,CenterPoint Energy Gas Transmission Co. (PF06-1) Carthage to Perryville Project,"LA, TX",2006-03-10,,171.9,1237.0,41240.0
+2006,2006-09-22,CP06-143,"Algonquin Gas Transmission, LLC Cape Cod Project",MA,2006-04-21,,3.5,38.0,0.0
+2006,2006-09-08,CP06-167,Questar Overthrust Pipeline Co. (PF06-9) Overthrust to Opal Pipeline Project,WY,2006-05-01,,27.1,550.0,0.0
+2006,2006-08-29,CP06-94,"Southern Star Central Gas Pipeline, Inc. Ozark Trails Expansion","KS, MO",2006-03-22,,2.0,24.6,0.0
+2006,2006-08-16,CP06-45,Northwest Pipeline Corp. Parachute Lateral Project,CO,2006-01-04,,37.6,450.0,0.0
+2006,2006-07-20,CP06-18,Tennessee Gas Pipeline Company Essex-Middlesex Lateral Project,MA,2005-10-31,,7.8,82.3,0.0
+2006,2006-07-14,CP06-58,Southern Natural Gas Company,AL,2006-02-01,,6.1,,0.0
+2006,2006-06-20,CP04-416,"Texas Eastern Transmission, LP (PF04-5) Logan Lateral (see Crown Landing CP04-411)","NJ, PA",2004-09-17,,11.0,900.0,0.0
+2006,2006-06-19,CP05-84,"Port Arthur Pipeline, L.P. (see Port Arthur LNG, L.P./CP05-83)","LA, TX",2005-02-28,,73.0,3000.0,0.0
+2006,2006-06-16,CP05-131,"Dominion Transmission, Inc. (see DCP LNG/CP05-130 & CP05-132)","NY, PA, VA, WV",2005-04-15,,114.0,700.0,23585.0
+2006,2006-06-16,CP05-132,"Dominion Cove Point LNG, LP (see DCP/CP05-130 & DTI/CP05-131)",MD,2005-04-15,,47.0,800.0,0.0
+2006,2006-06-15,CP05-388,Southern Natural Gas Company (PF05-7) Cypress Pipeline Project (see CP06-1),"FL, GA",2005-06-29,,177.0,500.0,31050.0
+2006,2006-06-15,CP06-1,Florida Gas Transmission Co. (PF05-11) Phase VII Expansion (Phase I and II)(see CP05-388),FL,2005-10-05,,32.6,160.0,9800.0
+2006,2006-06-15,CP05-357,"Cheniere Creole Trail Pl Co(PF05-8)(FD7/1/05;8/4/06) (see Creole Trail LNG, L.P./CP05-360)",LA,2005-05-23,,134.9,2000.0,0.0
+2006,2006-05-18,CP06-34,Transcontinental Gas Pipe Line Corp. Leidy to Long Island Expansion (PF05-6),"NJ, NY, PA",2005-12-07,,14.3,100.0,10000.0
+2006,2006-05-18,CP04-68,Freeport-McMoRan Energy LLC Coden Onshore Pipeline (see FME MPEH),AL,2004-02-27,,5.1,1500.0,0.0
+2006,2006-05-09,CP05-412,Tennessee Gas Pipeline Company Northeast ConneXion Project-New England,"MA, NY, PA",2005-09-06,,0.0,136.3,44850.0
+2006,2006-05-03,CP06-9,Florida Gas Transmission Company (PF05-13) FL Turnpike Enterprise SR 91 Widening,FL,2005-10-20,,26.0,,0.0
+2006,2006-04-26,CP06-35,"Trunkline Gas Company, LLC",TX,2005-12-08,,0.0,0.0,7000.0
+2006,2006-03-30,CP06-50,"Panhandle Eastern Pipe Line Co., LP Liberal 100-Line Bi-Directional Project",KS,2005-01-18,,0.0,,0.0
+2006,2006-03-10,CP05-372,Midwestern Gas Transmission Company MGT Eastern Extension Project (PF05-2),TN,2005-06-06,,30.9,120.0,0.0
+2006,2006-02-15,CP06-2,"Texas Gas Transmission, LLC Haughton Compressor Station T-1 Turbine Proj",LA,2005-10-04,,0.0,,5488.0
+2006,2006-02-08,CP05-413,"East Tennessee Natural Gas, LLC (PF05-3) Jewell Ridge Pipeline",VA,2005-09-08,,32.0,275.9,0.0
+2006,2006-02-06,CP06-16,Transcontinental Gas Pipe Line Corp. Station 50 HP Replacement Project,LA,2005-10-31,,0.0,,10310.0
+2005,2005-12-15,CP05-416,Tennessee Gas Pipeline Company Triple-T Extension Project,LA,2005-09-15,,6.2,200.0,0.0
+2005,2005-12-12,CP05-364,ANR Pipeline Company Wisconsin 2006 Expansion Project,WI,2005-05-31,,6.9,168.2,22990.0
+2005,2005-11-01,CP05-144,"Columbia Gas Transmission Corporation (see Hardy Storage Co,LLC) (PF04-14)","MD, VA, WV",2005-04-25,,33.1,171.6,0.0
+2005,2005-10-20,CP05-76,"Dominion South Pipeline Co., LP",TX,2005-02-28,,0.1,200.0,0.0
+2005,2005-09-22,CP05-54,"Wyoming Interstate Company, Ltd. Piecance Basin Expansion Project (PF04-13)","CO, WY",2005-01-24,,141.7,350.0,1650.0
+2005,2005-09-13,CP05-32,Northwest Pipeline Corporation Capacity Replacement Project (PF04-10),WA,2004-11-29,,79.5,,10760.0
+2005,2005-08-18,CP05-88,Northern Border Pipeline Company Chicago Expansion III Project,"IL, IA",2005-03-10,,0.0,130.0,16000.0
+2005,2005-08-10,CP05-49,Northern Natural Gas Company Bluff Creek/Tomah Expansion,"MN, WI",2005-01-10,,3.2,1.8,2500.0
+2005,2005-08-09,CP04-413,Entrega Gas Pipeline Inc. (PF04-7) EnCana Project (Rockies Express),"CO, WY",2004-09-17,,327.0,1500.0,32700.0
+2005,2005-07-27,CP05-40,"Rendezvous Gas Services, L.L.C.",WY,2004-12-27,,20.8,300.0,0.0
+2005,2005-07-27,CP05-74,"Maritimes & Northeast Pipeline, L.L.C. Haverhill Project",MA,2005-02-22,,0.1,47.0,0.0
+2005,2005-07-22,CP05-11,San Patricio Pipeline LLC (PF04-9) (see Ingleside Energy Center LLC/CP05-13),TX,2004-10-25,,26.4,1000.0,0.0
+2005,2005-07-15,CP04-41,"Mill River Pipeline, LLC (transports Weaver's Cove's 800 MMcf/d)",MA,2003-12-19,,6.1,800.0,0.0
+2005,2005-07-06,CP04-400,Golden Pass Pipeline LP (PF04-1)(see CP04-386) (see Golden Pass LNG Terminal LP deliv),"LA, TX",2004-08-20,,,2400.0,0.0
+2005,2005-07-06,CP05-73,Northern Natural Gas Company,MN,2005-02-18,,0.0,,0.0
+2005,2005-06-27,CP03-80,Eastern Shore Natural Gas Company,"DE, PA",2004-12-22,,21.0,7.4,0.0
+2005,2005-06-27,CP05-119,"Cameron Interstate Pipeline, LLC (See Cameron LNG, LLC/CP02-374)",LA,2005-04-11,,36.5,1500.0,0.0
+2005,2005-06-16,CP05-2,El Paso Natural Gas Company Line No. 1903 Project,"AZ, CA",2004-10-05,,6.4,502.0,0.0
+2005,2005-06-15,CP04-405,Vista del Sol Pipeline LP (project will not be built) ExxonMobil (PF04-3) (see Vista Terminal 04-395),TX,2004-08-27,,25.0,1100.0,0.0
+2005,2005-06-01,CP05-34,Natural Gas Pipeline Company of America,"OK, TX",2004-12-06,,0.0,71.0,17976.0
+2005,2005-06-01,CP05-50,Colorado Interstate Gas Company (PF05-1) Raton Basin 2005 Expansion Project,"CO, KS, OK",2005-01-12,,102.0,105.0,1770.0
+2005,2005-05-27,CP05-3,CenterPoint Energy Gas Transmission Co. Line AD Transportation Expansion,OK,2004-10-06,,0.0,112.9,28265.0
+2005,2005-05-27,CP05-45,TransColorado Gas Transmission Corp. North Expansion Project,CO,2005-01-06,,0.4,300.0,4061.0
+2005,2005-04-19,CP05-37,Transcontinental Gas Pipe Line Corp.,VA,2004-12-14,,0.0,,0.0
+2005,2005-04-18,CP04-44,"Cheniere Corpus Christi Pipeline Company (transports Corpus Christi LNG, L.P.'s 2,600 MMcf/d)",TX,2003-12-22,,24.0,2600.0,0.0
+2005,2005-03-07,CP04-424,"Petal Gas Storage, L.L.C",MS,2004-09-30,,0.0,600.0,0.0
+2005,2005-02-10,CP04-396,Transcontinental Gas Pipe Line Corporation Central New Jersey Expansion Project (PF04-12),NJ,2004-08-11,,3.8,105.0,0.0
+2005,2005-01-25,CP04-340,Southern Natural Gas Company,GA,2004-05-18,,6.4,,0.0
+2005,2005-01-24,CP04-60,Tennessee Gas Pipeline Company Tewksbury-Andover Lateral Project,MA,2004-05-28,,5.3,25.0,0.0
+2005,2005-01-21,CP05-5,Questar Pipeline Company (PF04-6-000) Southern System Expansion Project,"CO, UT",2004-10-12,,18.7,102.0,15600.0
+2005,2005-01-19,CP05-1,Eastern Shore Natural Gas Company,DE,2005-10-04,,0.0,,0.0
+2004,2004-12-22,CP04-343,Paiute Pipeline Company,NV,2004-05-21,,0.0,,3747.0
+2004,2004-12-21,CP04-38,"Cheniere Sabine Pass Pipeline Co. (see CP04-47) (transports Sabine Pass LNG, L.P. 2,600 MMcf/d)",LA,2003-12-22,,16.0,2600.0,0.0
+2004,2004-12-17,CP04-420,"Trunkline Gas Company, LLC",TX,2005-09-24,,0.0,200.0,1675.0
+2004,2004-11-23,CP04-377,CenterPoint Energy Gas Transmission Co,AR,2004-07-12,,0.0,70.0,6380.0
+2004,2004-09-27,CP04-345,"Cheyenne Plains Gas Pipeline Co., LLC Cheyenne Plains 2005 Expansion Project",CO,2004-05-25,,0.0,170.0,10310.0
+2004,2004-09-17,CP04-64,"Trunkline Gas Company, LLC LNG Loop Project",LA,2004-02-12,,22.8,1500.0,0.0
+2004,2004-08-23,CP04-87,Natural Gas Pipeline Company of America,"OK, TX",2004-03-23,,0.0,60.0,0.0
+2004,2004-08-18,CP04-314,Algonquin Gas Transmission Company I-8 System Uprate Project,MA,2004-04-30,,0.0,140.0,0.0
+2004,2004-08-05,CP04-104,Transwestern Pipeline Company San Juan Lateral Expansion (PF03-8),NM,2004-04-08,,72.6,375.0,20000.0
+2004,2004-07-28,CP04-347,Questar Pipeline Company,UT,2004-06-02,,0.0,10.0,0.0
+2004,2004-07-12,CP04-51,ANR Pipeline Company EastLeg Project,WI,2004-01-12,,8.2,143.4,0.0
+2004,2004-06-02,CP04-1,ANR Pipeline Company NorthLeg Project,WI,2003-10-01,,0.0,107.2,6000.0
+2004,2004-06-02,CP04-67,Algonquin Gas Transmission Company Everett Alternative Project,"CT, MA, RI",2004-02-26,,0.1,60.0,0.0
+2004,2004-05-11,CP04-90,"Wyoming Interstate Company, Ltd. Echo Springs Project",WY,2004-03-29,,5.3,116.0,2370.0
+2004,2004-05-06,CP03-342,Discovery Gas Transmission LLC Market Expansion Project,LA,2003-07-23,,2.5,150.0,0.0
+2004,2004-03-30,CP04-30,Transcontinental Gas Pipe Line Corp.,SC,2003-12-12,,0.0,0.0,0.0
+2004,2004-03-24,CP03-301,Colorado Interstate Gas Company Cheyenne Plains Jumper Compressor Project,CO,2003-05-20,,0.0,118.3,2443.0
+2004,2004-03-24,CP03-302,Cheyenne Plains Gas Pipeline Company Cheyenne Plains Project (PF03-1),"CO, KS",2003-05-20,,387.2,560.0,20620.0
+2004,2004-03-24,CP04-12,TransColorado Gas Transmission Corp. TransColorado Expansion,CO,2003-10-31,,0.1,125.0,20120.0
+2004,2004-03-24,CP01-409,"Calypso U.S. Pipeline, LLC Calypso Pipeline Project (LNG/Bhms)",FL,2001-07-20,,41.8,832.0,0.0
+2004,2004-02-18,CP01-49,Northwest Pipeline Corporation Everett Delta Lateral Project,WA,2003-06-25,,9.2,113.1,0.0
+2004,2004-01-29,CP02-90,AES Ocean Express LLC Ocean Express Pipeline (LNG/Bhms),FL,2002-02-21,,53.6,842.0,0.0
+2003,2003-11-18,CP03-74,"Dominion Cove Point LNG, LP Cove Point East Project",VA,2003-03-28,,0.0,445.0,19340.0
+2003,2003-10-08,CP03-323,Pinnacle Pipeline Company,NM,2003-06-19,,2.4,42.0,0.0
+2003,2003-10-08,CP03-80,Eastern Shore Natural Gas Company,"DE, PA",2003-04-01,,5.7,15.1,0.0
+2003,2003-09-17,CP03-57,El Paso Natural Gas Company Bondad Expansion Project,CO,2003-02-27,,0.0,140.0,7650.0
+2003,2003-09-11,CP03-43,"Texas Eastern Transmission, LP Mid-Atlantic Expansion Project",PA,2003-01-24,,34.6,223.0,0.0
+2003,2003-07-30,CP03-32,Northwest Pipeline Corporation,WA,2002-12-23,,0.8,0.0,0.0
+2003,2003-07-14,CP03-31,Paiute Pipeline Company,NV,2002-12-19,,14.5,5.9,0.0
+2003,2003-06-17,CP03-84,Transcontinental Gas Pipe Line Corp. Mobile Bay Replacement Project,AL,2003-04-02,,1.5,0.0,0.0
+2003,2003-06-05,CP02-434,ANR Pipeline Company West Leg Expansion,"IL, WI",2002-09-06,,32.8,220.0,0.0
+2003,2003-06-04,CP03-1,El Paso Natural Gas Company Line 2000 Power-UP Project (Phase I) Phase I,"AZ, NM, TX",2002-10-03,,0.0,120.0,73720.0
+2003,2003-06-04,CP03-1,El Paso Natural Gas Company Line 2000 Power-Up Project (Phase II) Phase II,"AZ, NM, TX",2002-10-03,,0.0,100.0,45000.0
+2003,2003-06-04,CP03-1,El Paso Natural Gas Company Line 2000 Power-Up Project (Phase III) Phase III,"AZ, TX",2002-10-03,,0.0,100.0,32880.0
+2003,2003-06-02,CP02-37,Williston Basin Interstate Pipeline Company (Grasslands Pipeline Project),"WY, MT, ND",2002-09-27,,253.0,80.0,5380.0
+2003,2003-05-07,CP03-18,City of Duluth Public Works & Utilities,"MN, WI",2002-11-29,,5.3,35.0,0.0
+2003,2003-04-17,CP02-436,Northern Natural Gas Company Project MAX,MN,2002-09-30,,4.6,22.0,1500.0
+2003,2003-03-19,CP03-8,Regent Resources Ltd.,MT,2002-10-29,,0.4,0.0,0.0
+2003,2003-02-20,CP02-381,"Texas Eastern Transmission, LP M-1 Expansion Project","AL, MS, TN",2002-06-05,,32.0,197.1,28000.0
+2003,2003-02-20,CP03-7,Colorado Interstate Gas Company,CO,2002-10-23,,0.0,92.2,9575.0
+2002,2002-12-24,CP02-116,Tennessee Gas Pipeline Company South Texas Expansion Project,TX,2002-03-18,,16.8,320.0,9470.0
+2002,2002-12-20,CP02-142,Columbia Gas Transmission Corporation Rock Springs Expansion,PA,2002-04-05,,9.1,270.0,6000.0
+2002,2002-11-21,CP01-415,East Tennessee Natural Gas Company (Patriot Project),"NC, TN, VA",2001-07-26,,183.0,510.0,61705.0
+2002,2002-10-31,CP02-31,Iroquois Gas Transmission Brookfield Project,CT,2001-11-20,,0.0,85.0,
+2002,2002-09-23,CP01-438,Northwest Pipeline Corporation (Rockies Displacement Project),"ID, OR, WY",2001-08-30,,91.1,191.0,24924.0
+2002,2002-09-19,CP01-384,"Islander East Pipeline Company, L.L.C.","NY, CT",2001-06-15,,50.4,285.0,0.0
+2002,2002-09-19,CP01-387,Algonquin Gas Transmission Company (Islander East Project),CT,2001-06-15,,0.0,285.0,10310.0
+2002,2002-09-18,CP02-1,Southern Natural Gas Company South System Expansion Project,"AL, GA, LA, MS",2001-10-01,,114.2,330.0,64660.0
+2002,2002-09-18,CP02-57,"SCG Pipeline, Inc.","GA, SC",2001-12-26,,18.1,190.0,0.0
+2002,2002-07-17,CP01-422,Kern River Gas Transmission Company (Pre PF),"WY, UT, NV, CA",2001-08-01,,716.7,885.6,
+2002,2002-06-28,CP02-44,National Fuel Gas Supply/Dominion Transmission/ Tennessee Gas Pipeline Company (2002 Ellisburg -Leidy Joint Facilities Expansion/ Can-East Project),PA,2001-12-07,,0.0,150.0,17535.0
+2002,2002-06-27,CP02-4,Northwest Pipeline Corporation (Evergreen Expansion Project),WA,2001-10-03,,27.8,223.5,
+2002,2002-06-12,CP02-45,"Texas Eastern Transmission, LP Hanging Rock Lateral Project",OH,2001-12-07,,9.6,250.0,0.0
+2002,2002-06-03,CP02-20,Iroquois Gas Transmission,NY,2001-11-08,,0.0,70.0,10000.0
+2002,2002-05-17,CP01-439,Columbia Gas Transmission Corporation Delaware Valley Energy Expansion Project,"NJ, PA",2001-08-31,,9.6,135.0,12000.0
+2002,2002-04-24,CP01-361,Northwest Pipeline Corporation (Gray's Harbor Lateral Project),WA,2001-05-11,,48.9,161.5,4700.0
+2002,2002-04-24,CP01-405,Kern River Gas Transmission Company (High Desert Lateral Project),CA,2001-07-18,,31.6,282.0,0.0
+2002,2002-02-14,CP01-388,Transcontinental Gas Pipe Line Corporation (Momentum Expansion Project),"AL, GA, MS, NC",2001-06-18,,50.0,322.9,45000.0
+2002,2002-01-30,CP01-153,Tuscarora Gas Transmission Company,"CA, NV",2001-04-12,,14.2,95.9,24000.0
+2002,2002-01-30,CP01-45,Colorado Interstate Gas Company,CO,2000-12-04,,119.1,282.0,4450.0
+2002,2002-01-16,CP01-22,"North Baja Pipeline, LLC","AZ, CA",2000-10-31,,79.8,500.0,7200.0
+2001,2001-12-26,CP00-232,Iroquois Gas Transmission (Eastchester Extension),NY,2000-04-28,,32.8,230.0,54300.0
+2001,2001-12-21,CP01-375,East Tennessee Natural Gas Company (TVA Project),TN,2001-05-25,,26.5,86.0,9525.0
+2001,2001-12-21,CP01-4,"Maritimes & Northeast Pipeline, L.L.C. (Phase III Project)",MA,2000-10-10,,25.0,360.0,0.0
+2001,2001-12-21,CP01-5,Algonquin Gas Transmission Company HubLine Project,MA,2000-10-10,,29.4,300.5,0.0
+2001,2001-11-20,CP01-360,Tennessee Gas Pipeline Company (Dracut Expansion),MA,2001-05-07,,11.9,200.0,0.0
+2001,2001-10-25,CP01-389,Transcontinental Gas Pipe Line Corp. (Leidy East Project),"PA, NJ",2001-06-19,,30.6,130.0,3400.0
+2001,2001-10-25,CP01-69,"Petal Gas Storage, L.L.C.",MS,2001-01-23,,59.0,700.0,9000.0
+2001,2001-10-11,CP01-80,East Tennessee Natural Gas Company (Murray Lateral),"TN, GA",2001-02-02,,27.0,170.0,10950.0
+2001,2001-07-27,CP00-40,Florida Gas Transmission Company (Phase V Expansion),"AL, MS, FL",1999-12-01,,231.1,269.7,89765.0
+2001,2001-07-26,CP01-31,Kern River Gas Transmission Company (Amended 2002 Expansion Project),"UT, CA, WY",2000-11-15,,0.0,10.5,21000.0
+2001,2001-07-25,CP01-141,PG&E Gas Transmission-Northwest Corp.,WA,2001-04-02,,21.0,207.0,97500.0
+2001,2001-07-25,CP01-145,"Otay Mesa Generating Company, LLC",CA,2001-04-06,,0.1,110.0,0.0
+2001,2001-07-13,CP01-154,">Maritimes & Northeast Pipeline, L.L.C.",ME,2001-04-13,,0.0,80.0,16622.0
+2001,2001-07-12,CP00-129,Horizon Pipeline Company,IL,2000-03-23,,28.5,380.0,8900.0
+2001,2001-07-12,CP01-115,Transwestern Pipeline Company,AZ,2001-03-29,,0.0,150.0,166000.0
+2001,2001-06-28,CP01-90,El Paso Natural Gas Company,AZ,2001-06-28,,5.0,620.0,0.0
+2001,2001-06-14,CP00-68,Questar Pipeline Company (Mainline 104 Project),UT,2000-01-10,,75.6,272.0,14950.0
+2001,2001-05-16,CP00-471,Wyoming Interstate Company (Medicine Bow Lateral Expansion),"WY, CO",2000-09-26,,155.0,675.0,7170.0
+2001,2001-05-16,CP01-1,Colorado Interstate Gas Company,"CO, KS",2000-10-02,,53.2,133.0,2850.0
+2001,2001-05-16,CP01-64,Trailblazer Pipeline Company,"CO, NE",2001-01-10,,0.0,324.0,54300.0
+2001,2001-05-07,CP00-422,El Paso Natural Gas Company (Line No. 2000 Project),"TX, NM, AZ",2000-07-31,,785.0,230.0,0.0
+2001,2001-04-06,CP01-106,Kern River Gas Transmission Company (California Action Project),"WY, UT, NV, CA",2001-03-15,,0.0,135.0,53900.0
+2001,2001-03-29,CP00-165,Transcontinental Gas Pipe Line Corporation (Sundance Expansion),"AL, GA, MS, NC",2000-04-03,,38.0,236.4,41225.0
+2001,2001-03-28,CP00-452,Colorado Interstate Gas Company,"CO, OK, KS",2000-09-05,,69.0,85.0,18050.0
+2001,2001-03-15,CP00-233,Southern Natural Gas Company (Southern System Expansion),"AL, GA, MS, SC",2000-05-01,,67.0,335.9,53880.0
+2001,2001-03-14,CP00-36,"Guardian Pipeline, L.L.C.","IL, WI",1999-11-30,,149.0,750.0,25080.0
+2001,2001-02-23,CP00-65,Tennessee Gas Pipeline Company (Stagecoach Storage Lateral),"NY, PA",1999-12-30,,27.6,500.0,13400.0
+2001,2001-02-21,CP00-6,"Gulfstream Natural Gas System, L.L.C.","AL, MS, FL",1999-10-15,,753.0,1130.0,120000.0
+2000,2000-12-29,CP00-441,ANR Pipeline Company (Wisconsin Market),LA,2000-08-16,,17.8,400.0,0.0
+2000,2000-08-01,CP00-47,Florida Gas Transmission Company (Phase IV Expansion),"AR, LA",1999-12-10,,41.7,430.0,0.0
+2000,2000-08-01,CP99-163,Northern Border Pipeline Company (Project 2000),"AZ, CA, NM, UT",1999-01-19,,751.0,120.0,18356.0
+2000,2000-05-22,CP99-392,"Wyoming Interstate Company, Ltd. (Medicine Bow Lateral Expansion)","AL, GA",1999-04-29,,44.3,204.1,31500.0
+2000,2000-04-03,CP99-624,Transcontinental Gas Pipe Line Corporation (Southcoast Expansion),"CO, WY",1999-09-16,,5.6,120.0,7170.0
+2000,2000-03-16,CP99-21,"Trans-Union Interstate Pipeline, L.P.","IA, IL, IN",1998-10-16,,34.4,544.0,22500.0
+2000,2000-02-28,CP99-94,Questar Southern Trails Pipeline (Oil to Gas Conversion),FL,1998-12-01,,205.0,239.4,48570.0
+2000,2000-02-23,CP99-241,Tennessee Gas Pipeline Company,"IL, WI",1999-03-05,,3.0,194.0,23000.0
+1999,1999-10-29,CP99-262,Tennessee Gas Pipeline Company (Eastern Express 2000),"CT, MA",1999-03-17,,0.0,173.0,13320.0
+1999,1999-07-28,CP99-102,Wyoming Interstate Company (Medicine Bow Lateral),"CO, WY",1998-12-03,,150.0,268.0,7170.0
+1999,1999-05-27,CP98-133,Vector Pipeline L.P.,"IL, IN, MI",1997-12-15,,328.0,1000.0,60000.0
+1999,1999-04-15,CP96-178,"Maritimes & Northeast Pipeline, L.L.C. (Maritimes Phase II)",ME,1996-02-08,,205.0,360.0,24933.0
+1999,1999-03-10,CP99-28,Tennessee Gas Pipeline Company,TX,1998-10-20,,9.3,185.0,0.0
+1999,1999-02-10,CP98-596,Columbia Gulf Transmission Company Mainline 1999 Project,"MS, TN",1998-06-05,,0.0,315.2,49114.0
+1998,1998-10-15,CP97-71,NorAm Gas Transmission Company (1998 Line F Replacement Project),LA,1996-10-25,,36.9,461.0,0.0
+1998,1998-09-17,CP97-168,Texas Eastern Transmission Corporation (1998 Lebanon Expansion Project),"ND, MN, IA, IL",1996-12-24,,887.0,1325.0,310000.0
+1998,1998-07-29,CP98-512,"Alliance Pipeline, L.P. (Alliance)",MS,1998-05-04,,31.0,403.0,0.0
+1998,1998-07-17,CP98-336,Transcontinental Gas Pipe Line Corporation,"IN, OH",1998-04-07,,0.0,302.3,17070.0
+1998,1998-04-15,CP97-724,Dauphin Island Gathering System,LA,1997-03-03,,61.2,170.0,0.0
+1998,1998-02-13,CP98-6,"Destin Pipeline Company, Inc.",AL,1997-10-03,,13.0,369.0,0.0
+1998,1998-02-02,CP97-92,ANR Pipeline Company,AL,1996-11-12,,76.8,600.0,56000.0
+1997,1997-11-12,CP96-655,"Destin Pipeline Company, Inc.",MS,1996-07-24,,75.8,1000.0,0.0
+1997,1997-09-24,CP96-249,Portland Natural Gas Transmission System,ME,1996-03-14,,186.3,178.0,0.0
+1997,1997-09-24,CP97-238,"Portland Natural Gas Transmission System Maritimes & Northeast Pipeline, L.L.C. (Ph II) (Phase II - Joint Facilities) (Capacity allocated to the respective Maritimes and Portland Projects)",ME,1997-02-10,,35.0,0.0,0.0
+1997,1997-08-01,CP95-194,Northern Border Pipeline Company (Expansion/Extension),"MT, ND, SD, IA, IL",1995-02-02,,390.1,1226.3,303500.0
+1997,1997-08-01,CP96-27,Natural Gas Pipeline Company of America (Amarillo Expansion),"IL, LA",1995-10-18,,85.8,345.0,9000.0
+1997,1997-07-31,CP97-238,"Portland Natural Gas Transmission System Maritimes & Northeast Pipeline, L.L.C. (PH I) (Phase I - Joint Facilities) (Capacity allocated to the respective Maritimes and Portland Projects)","ME, NH, MA",1997-02-10,,66.0,0.0,0.0
+1997,1997-07-22,CP97-105,Trunkline Gas Company,LA,1996-11-19,,0.0,500.0,30600.0
+1997,1997-06-27,CP97-300,Dauphin Island Gathering System (Phase I),AL,1997-03-21,,63.0,200.0,0.0
+1997,1997-06-12,CP97-25,Northern Natural Gas Company (Peak Day 2000 Expansion Program),"IA, KS, MN, NE, WI",1996-10-11,,32.0,267.0,41000.0
+1997,1997-06-11,CP93-252,El Paso Natural Gas Company (Samalayuca Lateral),TX,1993-03-16,,21.4,207.2,0.0
+1997,1997-05-30,CP96-477,K N Interstate Gas Transmission Corporation (Pony Express),"WY, NE, CO, KS, MO",1996-05-03,,880.0,255.0,50500.0
+1997,1997-05-14,CP96-213,Columbia Gas Transmission Corporation Expansion Project,"OH, PA, VA, WV",1996-02-28,,41.8,492.0,45699.0
+1997,1997-03-26,CP96-790,"Nautilius Pipeline Company, L.L.C.",LA,1996-09-16,,101.0,600.0,0.0
+1997,1997-02-27,CP96-288,"Wyoming Interstate Company, Ltd. (Expansion Project)","CO, WY",1996-03-29,,0.0,193.0,28212.0
+1997,1997-02-27,CP96-712,Discovery Gas Transmission LLC,LA,1996-08-14,,147.0,600.0,0.0

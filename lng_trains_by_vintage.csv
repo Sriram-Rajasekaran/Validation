@@ -1,0 +1,748 @@
+vintage,project,train,bcfd,status,in_service
+2018Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2018Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2018Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2018Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2018Q4,Sabine Pass,Train 5,0.5927547945205479,Commissioning,2018-07-01
+2018Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2018Q4,Elba Island,Trains 1-6,0.1975849315068493,Under construction,
+2018Q4,Elba Island,Trains 7-10,0.13172328767123287,Under construction,
+2018Q4,Corpus Christi,Train 1,0.596,Commissioning,2018-07-01
+2018Q4,Corpus Christi,Train 2,0.596,Under construction,2019-07-01
+2018Q4,Corpus Christi,Train 3,0.596,Under construction,2021-07-01
+2018Q4,Cameron,Train 1,0.5927547945205479,Commissioning,
+2018Q4,Cameron,Train 2,0.5927547945205479,Under construction,2019-07-01
+2018Q4,Cameron,Train 3,0.5927547945205479,Under construction,2019-07-01
+2018Q4,Freeport,Train 1,0.6586164383561645,Commissioning,
+2018Q4,Freeport,Train 2,0.6586164383561645,Under construction,
+2018Q4,Freeport,Train 3,0.6586164383561645,Under construction,2020-07-01
+2019Q1,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2019Q1,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2019Q1,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2019Q1,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2019Q1,Sabine Pass,Train 5,0.5927547945205479,Commercial operation,2018-07-01
+2019Q1,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2019Q1,Elba Island,Trains 1-6,0.1975849315068493,Commissioning,
+2019Q1,Elba Island,Trains 7-10,0.13172328767123287,Under construction,
+2019Q1,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2019Q1,Corpus Christi,Train 2,0.596,Commissioning,2019-07-01
+2019Q1,Corpus Christi,Train 3,0.596,Under construction,2021-07-01
+2019Q1,Cameron,Train 1,0.5927547945205479,Commissioning,
+2019Q1,Cameron,Train 2,0.5927547945205479,Under construction,2019-07-01
+2019Q1,Cameron,Train 3,0.5927547945205479,Under construction,2019-07-01
+2019Q1,Freeport,Train 1,0.6586164383561645,Commissioning,
+2019Q1,Freeport,Train 2,0.6586164383561645,Under construction,
+2019Q1,Freeport,Train 3,0.6586164383561645,Under construction,2020-07-01
+2019Q2,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2019Q2,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2019Q2,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2019Q2,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2019Q2,Sabine Pass,Train 5,0.5927547945205479,Commercial operation,2018-07-01
+2019Q2,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2019Q2,Elba Island,Trains 1-6,0.1975849315068493,Commissioning,
+2019Q2,Elba Island,Trains 7-10,0.13172328767123287,Under construction,
+2019Q2,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2019Q2,Corpus Christi,Train 2,0.596,Commissioning,
+2019Q2,Corpus Christi,Train 3,0.596,Under construction,2021-07-01
+2019Q2,Cameron,Train 1,0.5927547945205479,Commissioning,2019-07-01
+2019Q2,Cameron,Train 2,0.5927547945205479,Under construction,
+2019Q2,Cameron,Train 3,0.5927547945205479,Under construction,
+2019Q2,Freeport,Train 1,0.6586164383561645,Commissioning,
+2019Q2,Freeport,Train 2,0.6586164383561645,Under construction,
+2019Q2,Freeport,Train 3,0.6586164383561645,Under construction,
+2019Q2,Calcasieu Pass,Trains 1-5,0.6586164383561645,Under construction,2023-07-01
+2019Q2,Calcasieu Pass,Trains 6-10,0.6586164383561645,Under construction,2024-07-01
+2019Q2,Golden Pass,Train 1,0.6757990867579909,Under construction,2024-07-01
+2019Q2,Golden Pass,Train 2,0.6757990867579909,Under construction,2025-07-01
+2019Q2,Golden Pass,Train 3,0.6757990867579909,Under construction,2025-07-01
+2019Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2019Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2019Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2019Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2019Q4,Sabine Pass,Train 5,0.5927547945205479,Commercial operation,2018-07-01
+2019Q4,Sabine Pass,Train 6,0.5927547945205479,Under construction,2023-07-01
+2019Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2019Q4,Elba Island,Trains 1-6,0.1975849315068493,Commissioning,2020-07-01
+2019Q4,Elba Island,Trains 7-10,0.13172328767123287,Under construction,
+2019Q4,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2019Q4,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2019Q4,Corpus Christi,Train 3,0.596,Under construction,2021-07-01
+2019Q4,Cameron,Train 1,0.5927547945205479,Commercial operation,2019-07-01
+2019Q4,Cameron,Train 2,0.5927547945205479,Commissioning,2020-07-01
+2019Q4,Cameron,Train 3,0.5927547945205479,Under construction,2020-07-01
+2019Q4,Freeport,Train 1,0.6586164383561645,Commissioning,2019-07-01
+2019Q4,Freeport,Train 2,0.6586164383561645,Under construction,2020-07-01
+2019Q4,Freeport,Train 3,0.6586164383561645,Under construction,2020-07-01
+2019Q4,Golden Pass,Train 1,0.6757990867579909,Under construction,2024-07-01
+2019Q4,Golden Pass,Train 2,0.6757990867579909,Under construction,2025-07-01
+2019Q4,Golden Pass,Train 3,0.6757990867579909,Under construction,2025-07-01
+2019Q4,Calcasieu Pass,Trains 1-5,0.6586164383561645,Under construction,2023-07-01
+2019Q4,Calcasieu Pass,Trains 6-10,0.6586164383561645,Under construction,2024-07-01
+2020Q1,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2020Q1,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2020Q1,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2020Q1,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2020Q1,Sabine Pass,Train 5,0.5927547945205479,Commercial operation,2018-07-01
+2020Q1,Sabine Pass,Train 6,0.5927547945205479,Under construction,2023-07-01
+2020Q1,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2020Q1,Elba Island,Trains 1-6,0.1975849315068493,Commissioning,2019-07-01
+2020Q1,Elba Island,Trains 7-10,0.13172328767123287,Under construction,2020-07-01
+2020Q1,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2020Q1,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2020Q1,Corpus Christi,Train 3,0.596,Under construction,2021-07-01
+2020Q1,Cameron,Train 1,0.5927547945205479,Commercial operation,2019-07-01
+2020Q1,Cameron,Train 2,0.5927547945205479,Commissioning,2020-07-01
+2020Q1,Cameron,Train 3,0.5927547945205479,Under construction,2020-07-01
+2020Q1,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2020Q1,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2020Q1,Freeport,Train 3,0.6586164383561645,Under construction,2020-07-01
+2020Q1,Golden Pass,Train 1,0.6757990867579909,Under construction,2024-07-01
+2020Q1,Golden Pass,Train 2,0.6757990867579909,Under construction,2025-07-01
+2020Q1,Golden Pass,Train 3,0.6757990867579909,Under construction,2025-07-01
+2020Q1,Calcasieu Pass,Trains 1-5,0.6586164383561645,Under construction,2023-07-01
+2020Q1,Calcasieu Pass,Trains 6-10,0.6586164383561645,Under construction,2024-07-01
+2020Q2,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2020Q2,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2020Q2,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2020Q2,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2020Q2,Sabine Pass,Train 5,0.5927547945205479,Commercial operation,2018-07-01
+2020Q2,Sabine Pass,Train 6,0.5927547945205479,Under construction,2023-07-01
+2020Q2,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2020Q2,Elba Island,Trains 1-5*,0.165,Commercial operation,
+2020Q2,Elba Island,Trains 6-10*,0.165,Commissioning,2020-07-01
+2020Q2,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2020Q2,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2020Q2,Corpus Christi,Train 3,0.596,Under construction,2021-07-01
+2020Q2,Cameron,Train 1,0.5927547945205479,Commercial operation,2019-07-01
+2020Q2,Cameron,Train 2,0.5927547945205479,Commercial operation,2019-07-01
+2020Q2,Cameron,Train 3,0.5927547945205479,Commissioning,2020-07-01
+2020Q2,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2020Q2,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2020Q2,Freeport,Train 3,0.6586164383561645,Commissioning,2020-07-01
+2020Q2,Golden Pass,Train 1,0.6757990867579909,Under construction,2024-07-01
+2020Q2,Golden Pass,Train 2,0.6757990867579909,Under construction,2025-07-01
+2020Q2,Golden Pass,Train 3,0.6757990867579909,Under construction,2025-07-01
+2020Q2,Calcasieu Pass,Trains 1-5,0.6586164383561645,Under construction,2023-07-01
+2020Q2,Calcasieu Pass,Trains 6-10,0.6586164383561645,Under construction,2024-07-01
+2020Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2020Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2020Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2020Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2020Q4,Sabine Pass,Train 5,0.5927547945205479,Commercial operation,2018-07-01
+2020Q4,Sabine Pass,Train 6,0.5927547945205479,Under construction,2023-07-01
+2020Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2020Q4,Elba Island,Trains 1-5*,0.165,Commercial operation,
+2020Q4,Elba Island,Trains 6-10*,0.165,Commercial operation,2020-07-01
+2020Q4,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2020Q4,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2020Q4,Corpus Christi,Train 3,0.596,Under construction,2021-07-01
+2020Q4,Cameron,Train 1,0.5927547945205479,Commercial operation,2019-07-01
+2020Q4,Cameron,Train 2,0.5927547945205479,Commercial operation,2019-07-01
+2020Q4,Cameron,Train 3,0.5927547945205479,Commercial operation,2020-07-01
+2020Q4,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2020Q4,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2020Q4,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2020Q4,Golden Pass,Train 1,0.6757990867579909,Under construction,2024-07-01
+2020Q4,Golden Pass,Train 2,0.6757990867579909,Under construction,2025-07-01
+2020Q4,Golden Pass,Train 3,0.6757990867579909,Under construction,2025-07-01
+2020Q4,Calcasieu Pass,Trains 1-5,0.6586164383561645,Under construction,2023-07-01
+2020Q4,Calcasieu Pass,Trains 6-10,0.6586164383561645,Under construction,2024-07-01
+2021Q3,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2021Q3,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2021Q3,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2021Q3,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2021Q3,Sabine Pass,Train 5,0.5927547945205479,Commercial operation,2018-07-01
+2021Q3,Sabine Pass,Train 6,0.5927547945205479,Under construction,2021-07-01
+2021Q3,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2021Q3,Elba Island,Trains 1-5*,0.165,Commercial operation,
+2021Q3,Elba Island,Trains 6-10*,0.165,Commercial operation,2020-07-01
+2021Q3,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2021Q3,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2021Q3,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2021Q3,Cameron,Train 1,0.5927547945205479,Commercial operation,2019-07-01
+2021Q3,Cameron,Train 2,0.5927547945205479,Commercial operation,2019-07-01
+2021Q3,Cameron,Train 3,0.5927547945205479,Commercial operation,2020-07-01
+2021Q3,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2021Q3,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2021Q3,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2021Q3,Golden Pass,Train 1,0.6757990867579909,Under construction,2024-07-01
+2021Q3,Golden Pass,Train 2,0.6757990867579909,Under construction,2025-07-01
+2021Q3,Golden Pass,Train 3,0.6757990867579909,Under construction,2025-07-01
+2021Q3,Calcasieu Pass,Trains 1-5,0.6586164383561645,Under construction,2021-07-01
+2021Q3,Calcasieu Pass,Trains 6-10,0.6586164383561645,Under construction,2022-07-01
+2021Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2021Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2021Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2021Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2021Q4,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2021Q4,Sabine Pass,Train 6,0.593,Commissioning,2021-07-01
+2021Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2021Q4,Elba Island,Trains 1-5*,0.165,Commercial operation,2021-07-01
+2021Q4,Elba Island,Trains 6-10*,0.165,Commercial operation,2020-07-01
+2021Q4,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2021Q4,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2021Q4,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2021Q4,Cameron,Train 1,0.5927547945205479,Commercial operation,2019-07-01
+2021Q4,Cameron,Train 2,0.5927547945205479,Commercial operation,2019-07-01
+2021Q4,Cameron,Train 3,0.5927547945205479,Commercial operation,2020-07-01
+2021Q4,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2021Q4,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2021Q4,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2021Q4,Calcasieu Pass,Trains 1-9**,0.6586164383561645,Commissioning,2021-07-01
+2021Q4,Calcasieu Pass,Trains 10-18**,0.6586164383561645,Under construction,2022-07-01
+2021Q4,Golden Pass,Train 1,0.6757990867579909,Under construction,2024-07-01
+2021Q4,Golden Pass,Train 2,0.6757990867579909,Under construction,2025-07-01
+2021Q4,Golden Pass,Train 3,0.6757990867579909,Under construction,2025-07-01
+2022Q2,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2022Q2,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2022Q2,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2022Q2,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2022Q2,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2022Q2,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2022Q2,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2022Q2,Elba Island,Trains 1-5*,0.1646541095890411,Commercial operation,2019-07-01
+2022Q2,Elba Island,Trains 6-10*,0.1646541095890411,Commercial operation,2020-07-01
+2022Q2,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2022Q2,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2022Q2,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2022Q2,Cameron,Train 1***,0.5927547945205479,Commercial operation,2019-07-01
+2022Q2,Cameron,Train 2***,0.5927547945205479,Commercial operation,2019-07-01
+2022Q2,Cameron,Train 3***,0.5927547945205479,Commercial operation,2020-07-01
+2022Q2,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2022Q2,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2022Q2,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2022Q2,Calcasieu Pass,Trains 1-9**,0.6586164383561645,Commercial operation,2021-07-01
+2022Q2,Calcasieu Pass,Trains 10-18**,0.6586164383561645,Commissioning,2022-07-01
+2022Q2,Golden Pass,Train 1****,0.6757990867579909,Under construction,2023-07-01
+2022Q2,Golden Pass,Train 2****,0.6757990867579909,Under construction,2024-07-01
+2022Q2,Golden Pass,Train 3****,0.6757990867579909,Under construction,2024-07-01
+2022Q2,Plaquemines LNG Phase 1,Trains 1-24*****,1.5806794520547944,Under construction,2024-07-01
+2022Q3,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2022Q3,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2022Q3,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2022Q3,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2022Q3,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2022Q3,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2022Q3,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2022Q3,Elba Island,Trains 1-5*,0.1646541095890411,Commercial operation,2019-07-01
+2022Q3,Elba Island,Trains 6-10*,0.1646541095890411,Commercial operation,2020-07-01
+2022Q3,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2022Q3,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2022Q3,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2022Q3,Cameron,Train 1**,0.5927547945205479,Commercial operation,2019-07-01
+2022Q3,Cameron,Train 2**,0.5927547945205479,Commercial operation,2019-07-01
+2022Q3,Cameron,Train 3**,0.5927547945205479,Commercial operation,2020-07-01
+2022Q3,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2022Q3,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2022Q3,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2022Q3,Calcasieu Pass,Trains 1-9***,0.6586164383561645,Commercial operation,2021-07-01
+2022Q3,Calcasieu Pass,Trains 10-18***,0.6586164383561645,Commissioning,2022-07-01
+2022Q3,Golden Pass,Train 1****,0.6757990867579909,Under construction,2023-07-01
+2022Q3,Golden Pass,Train 2****,0.6757990867579909,Under construction,2024-07-01
+2022Q3,Golden Pass,Train 3****,0.6757990867579909,Under construction,2024-07-01
+2022Q3,Plaquemines LNG Phase 1,Trains 1-24*****,1.5806794520547944,Under construction,2024-07-01
+2022Q3,Corpus Christi Liquefaction Stage III,Trains 1-14******,1.31723,Under construction,2025-07-01
+2022Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2022Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2022Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2022Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2022Q4,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2022Q4,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2022Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2022Q4,Elba Island,Trains 1-5*,0.1646541095890411,Commercial operation,2019-07-01
+2022Q4,Elba Island,Trains 6-10*,0.1646541095890411,Commercial operation,2020-07-01
+2022Q4,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2022Q4,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2022Q4,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2022Q4,Cameron,Train 1**,0.5927547945205479,Commercial operation,2019-07-01
+2022Q4,Cameron,Train 2**,0.5927547945205479,Commercial operation,2019-07-01
+2022Q4,Cameron,Train 3**,0.5927547945205479,Commercial operation,2020-07-01
+2022Q4,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2022Q4,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2022Q4,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2022Q4,Calcasieu Pass,Trains 1-9***,0.6586164383561645,Commercial operation,2021-07-01
+2022Q4,Calcasieu Pass,Trains 10-18***,0.6586164383561645,Commissioning,2022-07-01
+2022Q4,Golden Pass,Train 1****,0.6757990867579909,Under construction,2024-07-01
+2022Q4,Golden Pass,Train 2****,0.6757990867579909,Under construction,2024-07-01
+2022Q4,Golden Pass,Train 3****,0.6757990867579909,Under construction,2025-07-01
+2022Q4,Plaquemines LNG Phase 1,Trains 1-24*****,1.5806794520547944,Under construction,2024-07-01
+2022Q4,Corpus Christi Liquefaction Stage III,Trains 1-14******,1.31723,Under construction,2025-07-01
+2023Q1,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2023Q1,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2023Q1,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2023Q1,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2023Q1,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2023Q1,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2023Q1,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2023Q1,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2023Q1,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2023Q1,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2023Q1,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2023Q1,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2023Q1,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q1,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q1,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2023Q1,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2023Q1,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2023Q1,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2023Q1,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2023Q1,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commissioning,2022-07-01
+2023Q1,Golden Pass,Train 1D,0.6757990867579909,Under construction,2024-07-01
+2023Q1,Golden Pass,Train 2D,0.6757990867579909,Under construction,2025-07-01
+2023Q1,Golden Pass,Train 3D,0.6757990867579909,Under construction,2025-07-01
+2023Q1,Plaquemines LNG Phase 1,Trains 1-24E,1.5806794520547944,Under construction,2024-07-01
+2023Q1,Plaquemines LNG Phase 2,Trains 1-12F,0.7903397260273972,Under construction,2025-07-01
+2023Q1,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2023Q1,Corpus Christi Liquefaction Stage III,Trains 1-14G,1.31723,Under construction,2025-07-01
+2023Q2,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2023Q2,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2023Q2,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2023Q2,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2023Q2,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2023Q2,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2023Q2,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2023Q2,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2023Q2,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2023Q2,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2023Q2,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2023Q2,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2023Q2,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q2,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q2,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2023Q2,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2023Q2,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2023Q2,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2023Q2,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2023Q2,Calcasieu Pass,Trains 10-18C,0.6586164383561645,CommissioningD,2022-07-01
+2023Q2,Golden Pass,Train 1E,0.6757990867579909,Under construction,
+2023Q2,Golden Pass,Train 2E,0.6757990867579909,Under construction,
+2023Q2,Golden Pass,Train 3E,0.6757990867579909,Under construction,
+2023Q2,Plaquemines LNG Phase 1,Trains 1-18F,1.3040605479452054,Under construction,
+2023Q2,Plaquemines LNG Phase 2,Trains 19-36F,1.3040605479452054,Under construction,2025-07-01
+2023Q2,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2023Q2,Corpus Christi Liquefaction Stage III,Trains 1-14G,1.31723,Under construction,2025-07-01
+2023Q3,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2023Q3,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2023Q3,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2023Q3,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2023Q3,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2023Q3,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2023Q3,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2023Q3,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2023Q3,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2023Q3,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2023Q3,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2023Q3,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2023Q3,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q3,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q3,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2023Q3,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2023Q3,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2023Q3,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2023Q3,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2023Q3,Calcasieu Pass,Trains 10-18C,0.6586164383561645,CommissioningD,2022-07-01
+2023Q3,Golden Pass,Train 1E,0.6757990867579909,Under construction,
+2023Q3,Golden Pass,Train 2E,0.6757990867579909,Under construction,
+2023Q3,Golden Pass,Train 3E,0.6757990867579909,Under construction,
+2023Q3,Plaquemines LNG Phase 1,Trains 1-18F,1.3040605479452054,Under construction,
+2023Q3,Plaquemines LNG Phase 2,Trains 19-36F,1.3040605479452054,Under construction,2025-07-01
+2023Q3,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2023Q3,Corpus Christi Liquefaction Stage III,Trains 1-14G,1.31723,Under construction,2025-07-01
+2023Q3,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2023Q3,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2023Q3,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2023Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2023Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2023Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2023Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2023Q4,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2023Q4,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2023Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2023Q4,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2023Q4,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2023Q4,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2023Q4,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2023Q4,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2023Q4,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q4,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2023Q4,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2023Q4,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2023Q4,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2023Q4,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2023Q4,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2023Q4,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operationD,2022-07-01
+2023Q4,Golden Pass,Train 1E,0.6757990867579909,Under construction,2025-04-01
+2023Q4,Golden Pass,Train 2E,0.6757990867579909,Under construction,2025-10-01
+2023Q4,Golden Pass,Train 3E,0.6757990867579909,Under construction,2026-04-01
+2023Q4,Plaquemines LNG Phase 1,Trains 1-18F,1.3040605479452054,Under construction,
+2023Q4,Plaquemines LNG Phase 2,Trains 19-36F,1.3040605479452054,Under construction,2025-07-01
+2023Q4,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2023Q4,Corpus Christi Liquefaction Stage III,Trains 1-14G,1.31723,Under construction,
+2023Q4,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2023Q4,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2023Q4,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2024Q1,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2024Q1,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2024Q1,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2024Q1,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2024Q1,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2024Q1,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2024Q1,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2024Q1,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2024Q1,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2024Q1,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2024Q1,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2024Q1,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2024Q1,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q1,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q1,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2024Q1,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2024Q1,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2024Q1,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2024Q1,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2024Q1,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operationD,2022-07-01
+2024Q1,Golden Pass,Train 1E,0.6757990867579909,Under construction,2025-04-01
+2024Q1,Golden Pass,Train 2E,0.6757990867579909,Under construction,2025-10-01
+2024Q1,Golden Pass,Train 3E,0.6757990867579909,Under construction,2026-04-01
+2024Q1,Plaquemines LNG Phase 1,Trains 1-18F,1.3040605479452054,Under construction,
+2024Q1,Plaquemines LNG Phase 2,Trains 19-36F,1.3040605479452054,Under construction,2026-07-01
+2024Q1,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2024Q1,Corpus Christi Liquefaction Stage III,Trains 1-14G,1.31723,Under construction,
+2024Q1,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2024Q1,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2024Q1,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2024Q2,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2024Q2,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2024Q2,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2024Q2,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2024Q2,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2024Q2,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2024Q2,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2024Q2,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2024Q2,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2024Q2,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2024Q2,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2024Q2,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2024Q2,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q2,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q2,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2024Q2,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2024Q2,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2024Q2,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2024Q2,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2024Q2,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operationD,2022-07-01
+2024Q2,Golden Pass,Train 1E,0.6757990867579909,Under construction,2025-04-01
+2024Q2,Golden Pass,Train 2E,0.6757990867579909,Under construction,2025-10-01
+2024Q2,Golden Pass,Train 3E,0.6757990867579909,Under construction,2026-04-01
+2024Q2,Plaquemines LNG Phase 1,Trains 1-18F,1.3040605479452054,Under construction,
+2024Q2,Plaquemines LNG Phase 2,Trains 19-36F,1.3040605479452054,Under construction,2026-07-01
+2024Q2,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2024Q2,Corpus Christi Liquefaction Stage III,Trains 1-14G,1.31723,Under construction,
+2024Q2,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2024Q2,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2024Q2,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2024Q3,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2024Q3,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2024Q3,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2024Q3,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2024Q3,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2024Q3,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2024Q3,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2024Q3,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2024Q3,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2024Q3,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2024Q3,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2024Q3,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2024Q3,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q3,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q3,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2024Q3,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2024Q3,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2024Q3,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2024Q3,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2024Q3,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operationD,2022-07-01
+2024Q3,Golden Pass,Train 1E,0.6757990867579909,Under construction,2026-07-01
+2024Q3,Golden Pass,Train 2E,0.6757990867579909,Under construction,2027-07-01
+2024Q3,Golden Pass,Train 3E,0.6757990867579909,Under construction,2027-07-01
+2024Q3,Plaquemines LNG Phase 1,Trains 1-18F,1.317232876712329,Under construction,2024-07-01
+2024Q3,Plaquemines LNG Phase 2,Trains 19-36F,1.317232876712329,Under construction,2025-07-01
+2024Q3,Corpus Christi Liquefaction Stage 3,Trains 1–7,1.31723,Under construction,
+2024Q3,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2024Q3,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2024Q3,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2028-07-01
+2024Q3,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2029-07-01
+2024Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2024Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2024Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2024Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2024Q4,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2024Q4,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2024Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2024Q4,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2024Q4,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2024Q4,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2024Q4,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2024Q4,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2024Q4,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q4,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2024Q4,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2024Q4,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2024Q4,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2024Q4,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2024Q4,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2024Q4,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operationD,2022-07-01
+2024Q4,Plaquemines LNG Phase 1,Trains 1-18F,1.3040605479452054,Commissioning,2024-07-01
+2024Q4,Plaquemines LNG Phase 2,Trains 19-36F,1.3040605479452054,Under construction,2025-07-01
+2024Q4,Corpus Christi Liquefaction Stage 3,Trains 1-7G,1.31723,Commissioning,2025-07-01
+2024Q4,Golden Pass,Train 1E,0.6757990867579909,Under construction,2026-04-01
+2024Q4,Golden Pass,Train 2E,0.6757990867579909,Under construction,2026-10-01
+2024Q4,Golden Pass,Train 3E,0.6757990867579909,Under construction,2027-04-01
+2024Q4,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2024Q4,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2024Q4,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2024Q4,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2025Q1,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2025Q1,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2025Q1,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2025Q1,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2025Q1,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2025Q1,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2025Q1,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2025Q1,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2025Q1,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2025Q1,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2025Q1,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2025Q1,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2025Q1,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q1,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q1,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2025Q1,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2025Q1,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2025Q1,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2025Q1,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2025Q1,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operationD,2022-07-01
+2025Q1,Plaquemines LNG Phase 1,Trains 1-18F,1.317232876712329,Commissioning,2024-07-01
+2025Q1,Plaquemines LNG Phase 2,Trains 19-36F,1.317232876712329,Under construction,2025-07-01
+2025Q1,Corpus Christi Liquefaction Stage 3,Trains 1-7G,1.31723,Commissioning,2025-07-01
+2025Q1,Golden Pass,Train 1E,0.6757990867579909,Under construction,2026-04-01
+2025Q1,Golden Pass,Train 2E,0.6757990867579909,Under construction,2026-10-01
+2025Q1,Golden Pass,Train 3E,0.6757990867579909,Under construction,2027-04-01
+2025Q1,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2025Q1,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2025Q1,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2025Q1,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2025Q2,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2025Q2,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2025Q2,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2025Q2,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2025Q2,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2025Q2,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2025Q2,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2025Q2,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2025Q2,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2025Q2,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2025Q2,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2025Q2,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2025Q2,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q2,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q2,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2025Q2,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2025Q2,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2025Q2,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2025Q2,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2025Q2,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operationD,2022-07-01
+2025Q2,Plaquemines LNG Phase 1,Trains 1-18F,1.317232876712329,Commissioning,2024-07-01
+2025Q2,Plaquemines LNG Phase 2,Trains 19-36F,1.317232876712329,Under construction,2025-07-01
+2025Q2,Corpus Christi Liquefaction Stage 3,Trains 1-7G,1.31723,Commissioning,2025-07-01
+2025Q2,Golden Pass,Train 1E,0.6757990867579909,Under construction,2026-04-01
+2025Q2,Golden Pass,Train 2E,0.6757990867579909,Under construction,2026-10-01
+2025Q2,Golden Pass,Train 3E,0.6757990867579909,Under construction,2027-04-01
+2025Q2,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2025Q2,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2025Q2,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2025Q2,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2025Q2,Woodside Louisiana LNG Phase 1,Trains 1-3,0.7271125479452055,Under constructionH,2029-07-01
+2025Q3,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2025Q3,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2025Q3,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2025Q3,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2025Q3,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2025Q3,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2025Q3,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2025Q3,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2025Q3,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2025Q3,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2025Q3,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2025Q3,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2025Q3,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q3,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q3,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2025Q3,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2025Q3,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2025Q3,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2025Q3,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2025Q3,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operation,2022-07-01
+2025Q3,Plaquemines LNG Phase 1,Trains 1-18E,1.317232876712329,Commissioning,2024-07-01
+2025Q3,Plaquemines LNG Phase 2,Trains 19-36E,1.317232876712329,Under construction,2025-07-01
+2025Q3,Corpus Christi Liquefaction Stage 3,Trains 1-7F,1.31723,Commissioning,2025-07-01
+2025Q3,Golden Pass,Train 1D,0.6757990867579909,Under construction,2026-04-01
+2025Q3,Golden Pass,Train 2D,0.6757990867579909,Under construction,2026-10-01
+2025Q3,Golden Pass,Train 3D,0.6757990867579909,Under construction,2027-04-01
+2025Q3,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2025Q3,Port Arthur LNG Phase 2,Trains 3-4,1.5806794520547944,Under construction,2031-07-01
+2025Q3,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2025Q3,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2025Q3,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2025Q3,Rio Grande LNG Phase 2,Train 4,0.72,Under construction,2030-07-01
+2025Q3,Woodside Louisiana LNG Phase 1,Trains 1-3,2.181337643835617,Under constructionG,2029-07-01
+2025Q3,Venture Global CP2 Phase 1H,Trains 1-26,2.0365714285714285,Under construction,2029-07-01
+2025Q4,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2025Q4,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2025Q4,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2025Q4,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2025Q4,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2025Q4,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2025Q4,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2025Q4,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2025Q4,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2025Q4,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2025Q4,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2025Q4,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2025Q4,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q4,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2025Q4,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2025Q4,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2025Q4,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2025Q4,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2025Q4,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2025Q4,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operation,2022-07-01
+2025Q4,Plaquemines LNG Phase 1,Trains 1-18E,1.317232876712329,Commissioning,2024-07-01
+2025Q4,Plaquemines LNG Phase 2,Trains 19-36E,1.317232876712329,Under construction,2025-07-01
+2025Q4,Corpus Christi Liquefaction Stage 3,Trains 1-7F,1.31723,Commissioning,2025-07-01
+2025Q4,Golden Pass,Train 1D,0.6757990867579909,Under construction,2026-04-01
+2025Q4,Golden Pass,Train 2D,0.6757990867579909,Under construction,2026-10-01
+2025Q4,Golden Pass,Train 3D,0.6757990867579909,Under construction,2027-04-01
+2025Q4,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2025Q4,Port Arthur LNG Phase 2,Trains 3-4,1.5806794520547944,Under construction,2031-07-01
+2025Q4,Rio Grande LNG Phase 1,Train 1,0.72,Under construction,2027-07-01
+2025Q4,Rio Grande LNG Phase 1,Train 2,0.72,Under construction,2027-07-01
+2025Q4,Rio Grande LNG Phase 1,Train 3,0.72,Under construction,2028-07-01
+2025Q4,Rio Grande LNG Phase 2,Train 4,0.72,Under construction,2030-07-01
+2025Q4,Rio Grande LNG Phase 2,Train 5,0.72,Under construction,2031-07-01
+2025Q4,Woodside Louisiana LNG Phase 1,Trains 1-3,2.181337643835617,Under constructionG,2029-07-01
+2025Q4,Venture Global CP2 Phase 1,Trains 1-26,2.0365714285714285,Under construction,2029-07-01
+2026Q1,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2026Q1,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2026Q1,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2026Q1,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2026Q1,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2026Q1,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2026Q1,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2026Q1,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2026Q1,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2026Q1,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2026Q1,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2026Q1,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2026Q1,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2026Q1,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2026Q1,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2026Q1,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2026Q1,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2026Q1,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2026Q1,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2026Q1,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operation,2022-07-01
+2026Q1,Plaquemines LNG Phase 1,Trains 1-18E,1.317232876712329,Commissioning,2024-07-01
+2026Q1,Plaquemines LNG Phase 2,Trains 19-36E,1.317232876712329,Commissioning,2025-07-01
+2026Q1,Corpus Christi Liquefaction Stage 3,Trains 1-7F,1.31723,Commissioning,2025-07-01
+2026Q1,Corpus Christi Liquefaction Midscale,Trains 8-9G,0.392535397260274,Under Construction,2028-07-01
+2026Q1,Golden Pass,Train 1D,0.6757990867579909,Under construction,2026-04-01
+2026Q1,Golden Pass,Train 2D,0.6757990867579909,Under construction,2026-10-01
+2026Q1,Golden Pass,Train 3D,0.6757990867579909,Under construction,2027-04-01
+2026Q1,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2026Q1,Port Arthur LNG Phase 2,Trains 3-4,1.5806794520547944,Under construction,2031-07-01
+2026Q1,Rio Grande LNG Phase 1,Train 1I,0.72,Under construction,2027-07-01
+2026Q1,Rio Grande LNG Phase 1,Train 2I,0.72,Under construction,2027-07-01
+2026Q1,Rio Grande LNG Phase 1,Train 3I,0.72,Under construction,2028-07-01
+2026Q1,Rio Grande LNG Phase 2,Train 4I,0.72,Under construction,2030-07-01
+2026Q1,Rio Grande LNG Phase 2,Train 5I,0.72,Under construction,2031-07-01
+2026Q1,Woodside Louisiana LNG Phase 1,Trains 1-3,2.181337643835617,Under constructionH,2029-07-01
+2026Q1,Venture Global CP2 Phase 1,Trains 1-26,2.04,Under construction,2027-10-01
+2026Q1,Venture Global CP2 Phase 2,Trains 27-36,0.6099999999999999,Under construction,2029-04-01
+2026Q2,Sabine Pass,Train 1,0.5927547945205479,Commercial operation,2016-07-01
+2026Q2,Sabine Pass,Train 2,0.5927547945205479,Commercial operation,2016-07-01
+2026Q2,Sabine Pass,Train 3,0.5927547945205479,Commercial operation,2017-07-01
+2026Q2,Sabine Pass,Train 4,0.5927547945205479,Commercial operation,2017-07-01
+2026Q2,Sabine Pass,Train 5,0.593,Commercial operation,2018-07-01
+2026Q2,Sabine Pass,Train 6,0.593,Commercial operation,2021-07-01
+2026Q2,Cove Point,Train 1,0.6915472602739726,Commercial operation,2018-07-01
+2026Q2,Elba Island,Trains 1-5A,0.1646541095890411,Commercial operation,2019-07-01
+2026Q2,Elba Island,Trains 6-10A,0.1646541095890411,Commercial operation,2020-07-01
+2026Q2,Corpus Christi,Train 1,0.596,Commercial operation,2018-07-01
+2026Q2,Corpus Christi,Train 2,0.596,Commercial operation,2019-07-01
+2026Q2,Corpus Christi,Train 3,0.596,Commercial operation,2020-07-01
+2026Q2,Cameron,Train 1B,0.5927547945205479,Commercial operation,2019-07-01
+2026Q2,Cameron,Train 2B,0.5927547945205479,Commercial operation,2019-07-01
+2026Q2,Cameron,Train 3B,0.5927547945205479,Commercial operation,2020-07-01
+2026Q2,Freeport,Train 1,0.6586164383561645,Commercial operation,2019-07-01
+2026Q2,Freeport,Train 2,0.6586164383561645,Commercial operation,2019-07-01
+2026Q2,Freeport,Train 3,0.6586164383561645,Commercial operation,2020-07-01
+2026Q2,Calcasieu Pass,Trains 1-9C,0.6586164383561645,Commercial operation,2022-07-01
+2026Q2,Calcasieu Pass,Trains 10-18C,0.6586164383561645,Commercial operation,2022-07-01
+2026Q2,Plaquemines LNG Phase 1,Trains 1-18E,1.317232876712329,Commissioning,2024-07-01
+2026Q2,Plaquemines LNG Phase 2,Trains 19-36E,1.317232876712329,Commissioning,2025-07-01
+2026Q2,Corpus Christi Liquefaction Stage 3,Trains 1-7F,1.31723,Commissioning,2025-07-01
+2026Q2,Corpus Christi Liquefaction Midscale,Trains 8-9G,0.392535397260274,Under Construction,2028-07-01
+2026Q2,Golden Pass,Train 1D,0.6757990867579909,Commissioning,2026-07-01
+2026Q2,Golden Pass,Train 2D,0.6757990867579909,Under construction,2026-10-01
+2026Q2,Golden Pass,Train 3D,0.6757990867579909,Under construction,2027-04-01
+2026Q2,Port Arthur LNG Phase 1,Trains 1-2,1.5806794520547944,Under construction,2027-07-01
+2026Q2,Port Arthur LNG Phase 2,Trains 3-4,1.5806794520547944,Under construction,2031-07-01
+2026Q2,Rio Grande LNG Phase 1,Train 1I,0.72,Under construction,2027-07-01
+2026Q2,Rio Grande LNG Phase 1,Train 2I,0.72,Under construction,2027-07-01
+2026Q2,Rio Grande LNG Phase 1,Train 3I,0.72,Under construction,2028-07-01
+2026Q2,Rio Grande LNG Phase 2,Train 4I,0.72,Under construction,2030-07-01
+2026Q2,Rio Grande LNG Phase 2,Train 5I,0.72,Under construction,2031-07-01
+2026Q2,Woodside Louisiana LNG Phase 1,Trains 1-3,2.181337643835617,Under constructionH,2029-07-01
+2026Q2,Venture Global CP2 Phase 1,Trains 1-26,2.04,Under construction,2027-10-01
+2026Q2,Venture Global CP2 Phase 2,Trains 27-36,0.6099999999999999,Under construction,2029-04-01
+2026Q2,Commonwealth LNG,Trains 1-6,1.092,Under construction,2030-07-01
+2026Q2,Delfin FLNG,Train 1,0.5266666666666667,Under construction,2030-07-01
+2026Q3,Sabine Pass,Train 1,0.59,Commercial operation,2016-07-01
+2026Q3,Sabine Pass,Train 2,0.59,Commercial operation,2016-07-01
+2026Q3,Sabine Pass,Train 3,0.59,Commercial operation,2017-07-01
+2026Q3,Sabine Pass,Train 4,0.59,Commercial operation,2017-07-01
+2026Q3,Sabine Pass,Train 5,0.59,Commercial operation,2018-07-01
+2026Q3,Sabine Pass,Train 6,0.59,Commercial operation,2021-07-01
+2026Q3,Cove Point,Train 1,0.69,Commercial operation,2018-07-01
+2026Q3,Elba Island,Trains 1-5A,0.16,Commercial operation,2019-07-01
+2026Q3,Elba Island,Trains 6-10A,0.16,Commercial operation,2020-07-01
+2026Q3,Corpus Christi,Train 1,0.6,Commercial operation,2018-07-01
+2026Q3,Corpus Christi,Train 2,0.6,Commercial operation,2019-07-01
+2026Q3,Corpus Christi,Train 3,0.6,Commercial operation,2020-07-01
+2026Q3,Cameron,Train 1B,0.59,Commercial operation,2019-07-01
+2026Q3,Cameron,Train 2B,0.59,Commercial operation,2019-07-01
+2026Q3,Cameron,Train 3B,0.59,Commercial operation,2020-07-01
+2026Q3,Freeport,Train 1,0.66,Commercial operation,2019-07-01
+2026Q3,Freeport,Train 2,0.66,Commercial operation,2019-07-01
+2026Q3,Freeport,Train 3,0.66,Commercial operation,2020-07-01
+2026Q3,Calcasieu Pass,Trains 1-9C,0.66,Commercial operation,2022-07-01
+2026Q3,Calcasieu Pass,Trains 10-18C,0.66,Commercial operation,2022-07-01
+2026Q3,Plaquemines LNG Phase 1,Trains 1-18E,1.32,Commissioning,2024-07-01
+2026Q3,Plaquemines LNG Phase 2,Trains 19-36E,1.32,Commissioning,2025-07-01
+2026Q3,Corpus Christi Liquefaction Stage 3,Trains 1-7F,1.32,Commissioning,2025-07-01
+2026Q3,Corpus Christi Liquefaction Midscale,Trains 8-9G,0.39,Under Construction,2028-07-01
+2026Q3,Golden Pass,Train 1D,0.68,Commissioning,2026-07-01
+2026Q3,Golden Pass,Train 2D,0.68,Under construction,2026-10-01
+2026Q3,Golden Pass,Train 3D,0.68,Under construction,2027-04-01
+2026Q3,Port Arthur LNG Phase 1,Trains 1-2,1.58,Under construction,2027-07-01
+2026Q3,Port Arthur LNG Phase 2,Trains 3-4,1.58,Under construction,2031-07-01
+2026Q3,Rio Grande LNG Phase 1,Train 1I,0.72,Under construction,2027-07-01
+2026Q3,Rio Grande LNG Phase 1,Train 2I,0.72,Under construction,2027-07-01
+2026Q3,Rio Grande LNG Phase 1,Train 3I,0.72,Under construction,2028-07-01
+2026Q3,Rio Grande LNG Phase 2,Train 4I,0.72,Under construction,2030-07-01
+2026Q3,Rio Grande LNG Phase 2,Train 5I,0.72,Under construction,2031-07-01
+2026Q3,Woodside Louisiana LNG Phase 1,Trains 1-3,2.18,Under constructionH,2029-07-01
+2026Q3,Venture Global CP2 Phase 1,Trains 1-26,2.04,Under construction,2027-10-01
+2026Q3,Venture Global CP2 Phase 2,Trains 27-36,0.61,Under construction,2029-04-01
+2026Q3,Commonwealth LNG,Trains 1-6,1.09,Under construction,2030-07-01
+2026Q3,Delfin FLNG,Train 1,0.53,Under construction,2030-07-01

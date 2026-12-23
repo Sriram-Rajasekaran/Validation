@@ -1,0 +1,166 @@
+demand,driver,lag,r,p,n,q,timing
+Domestic output proxy: IP other fabricated metal (3329),Construction: chemical plants,-17,0.4962178822662567,0.006963376665630368,172,0.0731212674905092,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Construction: computer/electronic/electrical plants (fabs),-5,0.3568042090968281,0.039063724989854255,184,0.18502321550164402,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Construction: data centers (private),-24,0.06443072086074107,0.8027209639830466,129,0.9064838174961155,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Construction: food/beverage plants,3,0.21811686211326056,0.1586115522115774,189,0.4019607830019427,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Construction: plastic/rubber plants,-2,0.2779756445625345,0.05051745556835333,187,0.2111327545016229,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Construction: private power incl. gas & oil,-12,0.37823844935904655,0.011926646476491881,177,0.09934915609797168,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Construction: transportation-equipment plants,-17,0.5533083032340677,0.00029517590460121843,172,0.01032704879744212,valve demand leads
+Domestic output proxy: IP other fabricated metal (3329),"EPA WIFIA water loans closed, trailing 12m",-11,0.266667834673846,0.1326150183575168,91,0.36306802053794923,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Gas pipeline projects: cost entering service next 12m,-22,0.13621141617734103,0.4913799720596368,155,0.7269002879245332,n.s.
+Domestic output proxy: IP other fabricated metal (3329),Gas pipeline projects: miles entering service next 12m,-18,0.1347461466524241,0.46184057616799845,143,0.7056997436624721,n.s.
+Exports: ALL VALVES,Construction: chemical plants,-11,0.6763958872381715,8.769273713306921e-11,176,5.515873165670053e-07,valve demand leads
+Exports: ALL VALVES,Construction: computer/electronic/electrical plants (fabs),-5,0.21422494790209792,0.35068649463817725,182,0.6171177305463074,n.s.
+Exports: ALL VALVES,Construction: data centers (private),-14,0.4893979380375079,0.007700221151353674,139,0.07681770384811225,n.s.
+Exports: ALL VALVES,Construction: food/beverage plants,-1,0.34960809514004226,0.003605811166067879,186,0.0534977110791887,n.s.
+Exports: ALL VALVES,Construction: plastic/rubber plants,-6,0.5870271588747787,1.386171839338969e-06,181,0.00043141384418018703,valve demand leads
+Exports: ALL VALVES,Construction: private power incl. gas & oil,-12,0.18738846755986438,0.2298842824093872,175,0.493673842468928,n.s.
+Exports: ALL VALVES,Construction: transportation-equipment plants,-16,0.5584326828542271,8.756253864506084e-06,171,0.0011240170777090464,valve demand leads
+Exports: ALL VALVES,"EPA WIFIA water loans closed, trailing 12m",-16,0.016120878922496917,0.9517766127032328,91,0.9782148519449891,n.s.
+Exports: ALL VALVES,Gas pipeline projects: cost entering service next 12m,12,0.18880518956362613,0.3527811463497519,175,0.6182251617093443,n.s.
+Exports: ALL VALVES,Gas pipeline projects: miles entering service next 12m,-21,0.37470486620472426,0.042453211887008256,138,0.1922319181901687,n.s.
+Imports: ALL VALVES,Construction: chemical plants,-13,0.4628614249204259,0.0005705954073765416,174,0.016615949594437254,valve demand leads
+Imports: ALL VALVES,Construction: computer/electronic/electrical plants (fabs),-8,0.38856745725783504,0.020784206505456326,179,0.1345823533646707,n.s.
+Imports: ALL VALVES,Construction: data centers (private),-13,0.4409885015115187,0.031817209968960765,139,0.16628229675206765,n.s.
+Imports: ALL VALVES,Construction: food/beverage plants,5,0.4789210147771872,0.010259726972082078,187,0.09117610372479693,n.s.
+Imports: ALL VALVES,Construction: plastic/rubber plants,-4,0.6269617159871119,0.00023396573869582384,183,0.009197778102479574,valve demand leads
+Imports: ALL VALVES,Construction: private power incl. gas & oil,-21,0.26890397654875436,0.0582440607084767,166,0.22854344470138394,n.s.
+Imports: ALL VALVES,Construction: transportation-equipment plants,-20,0.4548488020765769,0.019222531361815252,167,0.12931521097948442,n.s.
+Imports: ALL VALVES,Gas pipeline projects: cost entering service next 12m,12,0.26910554026336103,0.1866612065835178,175,0.44172271986844514,n.s.
+Imports: ALL VALVES,Gas pipeline projects: miles entering service next 12m,-22,0.37766913037925126,0.2257904358791859,137,0.4890571080165562,n.s.
+Imports: Ball,Construction: chemical plants,-9,0.42699376301734865,0.0025581425792608058,178,0.04482093822716008,valve demand leads
+Imports: Ball,Construction: computer/electronic/electrical plants (fabs),-7,0.3890428870839976,0.015858821605391114,180,0.11662500735427447,n.s.
+Imports: Ball,Construction: data centers (private),-19,0.4723025956926274,0.03697645675246293,134,0.1806965160740345,n.s.
+Imports: Ball,Construction: food/beverage plants,2,0.4370350731545263,0.006557338383982185,187,0.07120375579941991,n.s.
+Imports: Ball,Construction: plastic/rubber plants,0,0.633131574631452,1.5089196457812584e-06,187,0.00043141384418018703,coincident (±2m)
+Imports: Ball,Construction: private power incl. gas & oil,-18,0.3619700167005109,0.006209693728402497,169,0.06913092664009152,n.s.
+Imports: Ball,Construction: transportation-equipment plants,-21,0.3472541640239241,0.10538679014177521,166,0.31580891376453835,n.s.
+Imports: Ball,Gas pipeline projects: cost entering service next 12m,12,0.27189756304554363,0.16495977314815502,175,0.4109294942977802,n.s.
+Imports: Ball,Gas pipeline projects: miles entering service next 12m,-24,0.3789942481790215,0.09419384491357335,135,0.29683330887093007,n.s.
+Imports: Butterfly,Construction: chemical plants,-6,0.2944019323714353,0.08983620694206279,181,0.28874284193437655,n.s.
+Imports: Butterfly,Construction: computer/electronic/electrical plants (fabs),-5,0.1277401342248824,0.43019105583771955,182,0.6815873403574952,n.s.
+Imports: Butterfly,Construction: data centers (private),-2,0.43830011475270997,0.03955970695905302,139,0.18583312679047312,n.s.
+Imports: Butterfly,Construction: food/beverage plants,5,0.31007075312779414,0.16620648536473226,187,0.4127275139929593,n.s.
+Imports: Butterfly,Construction: plastic/rubber plants,-1,0.6337487271912569,8.09928244106089e-06,186,0.0010839252458355957,coincident (±2m)
+Imports: Butterfly,Construction: private power incl. gas & oil,-22,0.38793389061829153,0.0007381143910653997,165,0.01968175643635491,valve demand leads
+Imports: Butterfly,Construction: transportation-equipment plants,-13,0.2571478088991571,0.08786765976194412,174,0.2844506329915741,n.s.
+Imports: Butterfly,Gas pipeline projects: cost entering service next 12m,12,0.32003854338305354,0.10490525866059114,175,0.31466574963048083,n.s.
+Imports: Butterfly,Gas pipeline projects: miles entering service next 12m,-20,0.3457439035003032,0.276555720639438,139,0.5413002023835267,n.s.
+Imports: Check,Construction: chemical plants,-6,0.45582858023697026,0.0007869840405607331,181,0.020511041690059243,valve demand leads
+Imports: Check,Construction: computer/electronic/electrical plants (fabs),-8,0.3811063448240724,0.0143108082003314,179,0.11036152779098207,n.s.
+Imports: Check,Construction: data centers (private),-13,0.43845712746814763,0.015632676593073217,139,0.11595464123871524,n.s.
+Imports: Check,Construction: food/beverage plants,3,0.47182560785534994,8.840198280445423e-05,187,0.004640447508216509,driver leads
+Imports: Check,Construction: plastic/rubber plants,-1,0.5675698590531238,2.8741644800281106e-05,186,0.002342482282116079,coincident (±2m)
+Imports: Check,Construction: private power incl. gas & oil,-24,0.3041866561205995,0.029806261960524005,163,0.16134370717013424,n.s.
+Imports: Check,Construction: transportation-equipment plants,-20,0.3951103681041352,0.010262747446288746,167,0.09117610372479693,n.s.
+Imports: Check,"EPA WIFIA water loans closed, trailing 12m",4,0.03464441954421321,0.8336430692789799,86,0.9237787846538875,n.s.
+Imports: Check,Gas pipeline projects: cost entering service next 12m,-18,0.28627746581101715,0.11365927080761055,157,0.33098000619438445,n.s.
+Imports: Check,Gas pipeline projects: miles entering service next 12m,-21,0.39562426622921926,0.16169697848585363,138,0.40630132177282685,n.s.
+Imports: Control & regulating,Construction: chemical plants,-13,0.2919156682768418,0.011717268839856238,174,0.09826882800359431,n.s.
+Imports: Control & regulating,Construction: computer/electronic/electrical plants (fabs),-11,0.17003931744667908,0.3671460692048144,176,0.6301088063569666,n.s.
+Imports: Control & regulating,Construction: data centers (private),-22,0.5174040190374124,7.791475441841966e-05,131,0.004455307320835088,valve demand leads
+Imports: Control & regulating,Construction: food/beverage plants,7,0.369055271673709,0.07684178281053113,187,0.2657145760737992,n.s.
+Imports: Control & regulating,Construction: plastic/rubber plants,-5,0.48566502524412974,0.008339269850338643,182,0.08020490421808879,n.s.
+Imports: Control & regulating,Construction: private power incl. gas & oil,-23,0.23703453095817584,0.058715910011448325,164,0.2295357824561902,n.s.
+Imports: Control & regulating,Construction: transportation-equipment plants,-16,0.31279063755994124,0.04373644568671835,171,0.19478969997702897,n.s.
+Imports: Control & regulating,Gas pipeline projects: cost entering service next 12m,-16,0.3640796100217627,0.041583979580131596,159,0.19078280930636596,n.s.
+Imports: Control & regulating,Gas pipeline projects: miles entering service next 12m,-17,0.41391333582687906,0.035089803858965124,142,0.17530966344153348,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Construction: chemical plants,-5,0.29208564970872564,0.10251948884201563,182,0.3115205723750137,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Construction: computer/electronic/electrical plants (fabs),-8,0.23134729966588824,0.10327784309104263,179,0.3132196880629981,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Construction: data centers (private),-12,0.3899262125287904,0.0493250321801102,139,0.20863064179536783,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Construction: food/beverage plants,5,0.5113574374932977,0.009082500936277996,187,0.08496126658529717,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Construction: plastic/rubber plants,-5,0.5092328201794148,0.004715014662659372,182,0.05998257783557092,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Construction: private power incl. gas & oil,-7,0.2829729846827866,0.0682807529875249,180,0.24683099786869633,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Construction: transportation-equipment plants,-17,0.2725509258190999,0.11511456216094165,170,0.3341612779414645,n.s.
+Imports: Fluid power (hydraulic/pneumatic),"EPA WIFIA water loans closed, trailing 12m",-4,0.05111787174325751,0.7534582612682229,91,0.8802474857684105,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Gas pipeline projects: cost entering service next 12m,7,0.3780507433262829,0.01452505801195182,175,0.11096167354587128,n.s.
+Imports: Fluid power (hydraulic/pneumatic),Gas pipeline projects: miles entering service next 12m,-20,0.48082368751366167,0.07803034824816199,139,0.2674718749214926,n.s.
+Imports: Gate,Construction: chemical plants,-11,0.42147977186091196,0.00656568813412775,176,0.07120375579941991,n.s.
+Imports: Gate,Construction: computer/electronic/electrical plants (fabs),-2,0.5417135875665428,5.703532155768967e-05,185,0.003483030801921049,coincident (±2m)
+Imports: Gate,Construction: data centers (private),-15,0.39990994922901396,0.06386898449150819,138,0.23856051808288983,n.s.
+Imports: Gate,Construction: food/beverage plants,10,0.5136462023224554,0.007694446908806019,187,0.07681770384811225,n.s.
+Imports: Gate,Construction: plastic/rubber plants,2,0.5076036155728476,0.0008816767713152785,187,0.022094609129773315,coincident (±2m)
+Imports: Gate,Construction: private power incl. gas & oil,-20,0.3299721729879629,0.01531038747248305,167,0.1146456395260933,n.s.
+Imports: Gate,Construction: transportation-equipment plants,-14,0.48616126041334934,0.008169461484327421,173,0.07938713376882939,n.s.
+Imports: Gate,"EPA WIFIA water loans closed, trailing 12m",-16,0.09015381818384838,0.6224283509436941,91,0.8075841797352943,n.s.
+Imports: Gate,Gas pipeline projects: cost entering service next 12m,12,0.22247460366946384,0.280539424242372,175,0.5456379030564378,n.s.
+Imports: Gate,Gas pipeline projects: miles entering service next 12m,-15,0.23749101369154377,0.33903495743066503,144,0.6068667849285382,n.s.
+Imports: Globe,Construction: chemical plants,-5,0.4240311348966276,0.002263365270142253,182,0.04138537078254294,valve demand leads
+Imports: Globe,Construction: computer/electronic/electrical plants (fabs),9,0.269433857698024,0.01565207986614643,187,0.11596181667616143,n.s.
+Imports: Globe,Construction: data centers (private),0,0.3166664537609173,0.06739283553212964,139,0.24531304137563395,n.s.
+Imports: Globe,Construction: food/beverage plants,12,0.2486353008191814,0.20802969806022298,187,0.4669420653561393,n.s.
+Imports: Globe,Construction: plastic/rubber plants,3,0.5356331272583915,3.714207790973101e-06,187,0.0007079505153097214,driver leads
+Imports: Globe,Construction: private power incl. gas & oil,-13,0.38024003685753993,0.001474294175692172,174,0.030911034550345873,valve demand leads
+Imports: Globe,Construction: transportation-equipment plants,-5,0.2715266540116959,0.004250721564382617,182,0.05713042444437321,n.s.
+Imports: Globe,"EPA WIFIA water loans closed, trailing 12m",-24,0.15977204759225322,0.32906671521358277,83,0.5970088372349107,n.s.
+Imports: Globe,Gas pipeline projects: cost entering service next 12m,-11,0.10086333915597571,0.5397799975535529,164,0.7583506675248799,n.s.
+Imports: Globe,Gas pipeline projects: miles entering service next 12m,-23,0.24297602627237136,0.018263390992993067,136,0.1259613260372,n.s.
+Imports: Other valves (NESOI),Construction: chemical plants,-13,0.363995498062367,0.025630172137202242,174,0.14831074769365418,n.s.
+Imports: Other valves (NESOI),Construction: computer/electronic/electrical plants (fabs),-7,0.3212251390890471,0.03354592329363143,180,0.17085332592464914,n.s.
+Imports: Other valves (NESOI),Construction: data centers (private),-13,0.42813938213912994,0.04751833102846949,139,0.2038357525010957,n.s.
+Imports: Other valves (NESOI),Construction: food/beverage plants,3,0.3548019556839481,0.02920987860594924,187,0.16018320525843133,n.s.
+Imports: Other valves (NESOI),Construction: plastic/rubber plants,1,0.4363986939153236,0.0010665542275937042,187,0.02521423042858672,coincident (±2m)
+Imports: Other valves (NESOI),Construction: private power incl. gas & oil,-17,0.2923729562400391,0.07631505607916145,170,0.26432913146361536,n.s.
+Imports: Other valves (NESOI),Construction: transportation-equipment plants,-22,0.3741729062610146,0.015200151943568921,165,0.11429580166486811,n.s.
+Imports: Other valves (NESOI),Gas pipeline projects: cost entering service next 12m,7,0.25076061523376164,0.15320758764597733,175,0.3948275181167236,n.s.
+Imports: Other valves (NESOI),Gas pipeline projects: miles entering service next 12m,-23,0.3694640876848403,0.04468964495996874,136,0.19767782475260434,n.s.
+Imports: Parts,Construction: chemical plants,-15,0.5313864164803035,0.0008600006800811421,172,0.021989448283375543,valve demand leads
+Imports: Parts,Construction: computer/electronic/electrical plants (fabs),-7,0.4915883409020295,0.0046415140864383714,180,0.05958188490550481,n.s.
+Imports: Parts,Construction: data centers (private),-12,0.4211408413674018,0.019600818095628466,139,0.13017809516395276,n.s.
+Imports: Parts,Construction: food/beverage plants,6,0.44784494367072136,0.005994449123428794,187,0.06781490105461711,n.s.
+Imports: Parts,Construction: plastic/rubber plants,-4,0.5669764299562667,8.144693599840383e-05,183,0.004615326373242884,valve demand leads
+Imports: Parts,Construction: private power incl. gas & oil,-22,0.3330075283846905,0.047572477690239826,165,0.2038357525010957,n.s.
+Imports: Parts,Construction: transportation-equipment plants,-20,0.5505969768717043,0.005029685772742236,167,0.061790475606540364,n.s.
+Imports: Parts,"EPA WIFIA water loans closed, trailing 12m",4,0.017920444286237774,0.9244212898655262,86,0.9665855767353674,n.s.
+Imports: Parts,Gas pipeline projects: cost entering service next 12m,12,0.16664767643932854,0.40173084869441156,175,0.6573587508553196,n.s.
+Imports: Parts,Gas pipeline projects: miles entering service next 12m,-21,0.3266024680336752,0.24107423363910963,138,0.5060409175271142,n.s.
+Imports: Plug,Construction: chemical plants,-13,0.2628241425438352,0.1563188396655087,174,0.39860352565595597,n.s.
+Imports: Plug,Construction: computer/electronic/electrical plants (fabs),-8,0.26443937493713476,0.05617246257128581,179,0.2243331997291351,n.s.
+Imports: Plug,Construction: data centers (private),-19,0.39884024585079036,0.025128858915803416,134,0.14701135868643062,n.s.
+Imports: Plug,Construction: food/beverage plants,5,0.44040196319623676,7.154189438013182e-06,187,0.0010582616717702666,driver leads
+Imports: Plug,Construction: plastic/rubber plants,-2,0.5176981169586158,0.0010720737395701599,185,0.02521423042858672,coincident (±2m)
+Imports: Plug,Construction: private power incl. gas & oil,-23,0.4973253575742618,5.364072438589798e-05,164,0.003374001563872983,valve demand leads
+Imports: Plug,Construction: transportation-equipment plants,-14,0.3798667487325118,0.07399372136455272,173,0.2597277968862951,n.s.
+Imports: Plug,"EPA WIFIA water loans closed, trailing 12m",-13,0.04255504628487424,0.8394943681076631,91,0.9265519521665557,n.s.
+Imports: Plug,Gas pipeline projects: cost entering service next 12m,12,0.1697136145411662,0.3678420072065385,175,0.6306754295609301,n.s.
+Imports: Plug,Gas pipeline projects: miles entering service next 12m,-16,0.27702902556463455,0.2275736734497209,143,0.4912280048039617,n.s.
+Imports: Plumbing taps/faucets/trim,Construction: chemical plants,12,0.15186697240474026,0.2252708855174509,187,0.48826804614223507,n.s.
+Imports: Plumbing taps/faucets/trim,Construction: computer/electronic/electrical plants (fabs),-17,0.27292858025243677,0.13651567106836243,170,0.36941792129514933,n.s.
+Imports: Plumbing taps/faucets/trim,Construction: data centers (private),-24,0.07114142465204565,0.7588804064938103,129,0.8834250561635717,n.s.
+Imports: Plumbing taps/faucets/trim,Construction: food/beverage plants,-11,0.3457345858681261,0.06397463182713115,176,0.23877359194083592,n.s.
+Imports: Plumbing taps/faucets/trim,Construction: plastic/rubber plants,-8,0.2223819618092216,0.33539090565200447,179,0.602872878411755,n.s.
+Imports: Plumbing taps/faucets/trim,Construction: private power incl. gas & oil,12,0.19348953958116236,0.1526731808520979,187,0.3938943017061919,n.s.
+Imports: Plumbing taps/faucets/trim,Construction: transportation-equipment plants,12,0.3129440566562194,0.016491450275183544,187,0.11868560895984495,n.s.
+Imports: Plumbing taps/faucets/trim,"EPA WIFIA water loans closed, trailing 12m",-5,0.23839166754513533,0.11138056895350393,91,0.326936725206537,n.s.
+Imports: Plumbing taps/faucets/trim,Gas pipeline projects: cost entering service next 12m,-22,0.467301342949295,0.056291266464594265,153,0.22466501653699109,n.s.
+Imports: Plumbing taps/faucets/trim,Gas pipeline projects: miles entering service next 12m,-24,0.43383330226600475,0.03368546063378847,135,0.17101012702706173,n.s.
+Imports: Pressure-reducing,Construction: chemical plants,-14,0.4624886616005039,0.0031224758318574262,173,0.050111579866325966,n.s.
+Imports: Pressure-reducing,Construction: computer/electronic/electrical plants (fabs),-8,0.5345731922542418,0.006631497089301788,179,0.07121085331028305,n.s.
+Imports: Pressure-reducing,Construction: data centers (private),-17,0.46212314663208187,0.015818312529384166,136,0.11662500735427447,n.s.
+Imports: Pressure-reducing,Construction: food/beverage plants,4,0.4375041706932146,0.0001536008922088622,187,0.007043905723294185,driver leads
+Imports: Pressure-reducing,Construction: plastic/rubber plants,-4,0.44557636790116684,3.963970473874914e-05,183,0.0026791862713527416,valve demand leads
+Imports: Pressure-reducing,Construction: private power incl. gas & oil,-23,0.2764017042003289,0.12215178215671942,164,0.3460027525517035,n.s.
+Imports: Pressure-reducing,Construction: transportation-equipment plants,-15,0.45104732200417597,0.008410139776352965,172,0.08051716772185714,n.s.
+Imports: Pressure-reducing,"EPA WIFIA water loans closed, trailing 12m",9,0.25586857329624685,0.33799400797027945,81,0.6058655771254082,n.s.
+Imports: Pressure-reducing,Gas pipeline projects: cost entering service next 12m,12,0.213104863106197,0.09597425026520222,175,0.2998791957585607,n.s.
+Imports: Pressure-reducing,Gas pipeline projects: miles entering service next 12m,-24,0.26933109452107923,0.23830855715860555,135,0.5032940295861827,n.s.
+Imports: Safety & relief,Construction: chemical plants,-13,0.6080829986001304,5.594299193786196e-06,174,0.0009774483869143104,valve demand leads
+Imports: Safety & relief,Construction: computer/electronic/electrical plants (fabs),-4,0.4547630048024909,0.018524738259912143,183,0.12692876215124987,n.s.
+Imports: Safety & relief,Construction: data centers (private),-9,0.4415391774909259,0.003968509450249383,139,0.05534596211791063,n.s.
+Imports: Safety & relief,Construction: food/beverage plants,8,0.4738286484127415,0.0005914625154351574,187,0.01696257496958375,driver leads
+Imports: Safety & relief,Construction: plastic/rubber plants,-6,0.536815792165009,0.00033960248012465953,181,0.011435511619313703,valve demand leads
+Imports: Safety & relief,Construction: private power incl. gas & oil,-4,0.28843350405549595,0.01703129887649171,183,0.12063836704181628,n.s.
+Imports: Safety & relief,Construction: transportation-equipment plants,-16,0.6618690750577406,1.7304708985215614e-05,171,0.0016771057576028651,valve demand leads
+Imports: Safety & relief,"EPA WIFIA water loans closed, trailing 12m",5,0.057600621078768136,0.7052314268146207,85,0.8530951138818316,n.s.
+Imports: Safety & relief,Gas pipeline projects: cost entering service next 12m,11,0.24926363440311453,0.08250729244317073,175,0.2754622449403099,n.s.
+Imports: Safety & relief,Gas pipeline projects: miles entering service next 12m,-22,0.30775396855364623,0.14235709662352775,137,0.37978548425288045,n.s.
+Imports: Solenoid,Construction: chemical plants,-24,0.4144404129892794,5.507689457219388e-05,163,0.003430036305535639,valve demand leads
+Imports: Solenoid,Construction: computer/electronic/electrical plants (fabs),-10,0.23041119514668307,0.18947274036120043,177,0.44481238872381107,n.s.
+Imports: Solenoid,Construction: data centers (private),-12,0.3605896566452008,0.01596969444549428,139,0.11690348286336799,n.s.
+Imports: Solenoid,Construction: food/beverage plants,7,0.3136627206955471,0.19829631082826027,187,0.4549215858963217,n.s.
+Imports: Solenoid,Construction: plastic/rubber plants,-5,0.5199472590396895,0.0013359086470184779,182,0.028776936266254195,valve demand leads
+Imports: Solenoid,Construction: private power incl. gas & oil,-24,0.17650656752304386,0.16495755241858,163,0.4109294942977802,n.s.
+Imports: Solenoid,Construction: transportation-equipment plants,-24,0.35357564643410383,0.00010305685258036436,163,0.005104154352208598,valve demand leads
+Imports: Solenoid,"EPA WIFIA water loans closed, trailing 12m",3,0.10777284368802234,0.5807486677827389,87,0.7837178975227264,n.s.
+Imports: Solenoid,Gas pipeline projects: cost entering service next 12m,7,0.15978573947738414,0.519230265414061,175,0.7461636667704921,n.s.
+Imports: Solenoid,Gas pipeline projects: miles entering service next 12m,-23,0.29868314342455793,0.18344675591285753,136,0.43784645702834163,n.s.

@@ -1,0 +1,40 @@
+project,train,bcfd,status,in_service
+Sabine Pass,Train 1,0.59,Commercial operation,2016-07
+Sabine Pass,Train 2,0.59,Commercial operation,2016-07
+Sabine Pass,Train 3,0.59,Commercial operation,2017-07
+Sabine Pass,Train 4,0.59,Commercial operation,2017-07
+Sabine Pass,Train 5,0.59,Commercial operation,2018-07
+Sabine Pass,Train 6,0.59,Commercial operation,2021-07
+Cove Point,Train 1,0.69,Commercial operation,2018-07
+Elba Island,Trains 1-5A,0.16,Commercial operation,2019-07
+Elba Island,Trains 6-10A,0.16,Commercial operation,2020-07
+Corpus Christi,Train 1,0.6,Commercial operation,2018-07
+Corpus Christi,Train 2,0.6,Commercial operation,2019-07
+Corpus Christi,Train 3,0.6,Commercial operation,2020-07
+Cameron,Train 1B,0.59,Commercial operation,2019-07
+Cameron,Train 2B,0.59,Commercial operation,2019-07
+Cameron,Train 3B,0.59,Commercial operation,2020-07
+Freeport,Train 1,0.66,Commercial operation,2019-07
+Freeport,Train 2,0.66,Commercial operation,2019-07
+Freeport,Train 3,0.66,Commercial operation,2020-07
+Calcasieu Pass,Trains 1-9C,0.66,Commercial operation,2022-07
+Calcasieu Pass,Trains 10-18C,0.66,Commercial operation,2022-07
+Plaquemines LNG Phase 1,Trains 1-18E,1.32,Commissioning,2024-07
+Plaquemines LNG Phase 2,Trains 19-36E,1.32,Commissioning,2025-07
+Corpus Christi Liquefaction Stage 3,Trains 1-7F,1.32,Commissioning,2025-07
+Corpus Christi Liquefaction Midscale,Trains 8-9G,0.39,Under Construction,2028-07
+Golden Pass,Train 1D,0.68,Commissioning,2026-07
+Golden Pass,Train 2D,0.68,Under construction,2026-10
+Golden Pass,Train 3D,0.68,Under construction,2027-04
+Port Arthur LNG Phase 1,Trains 1-2,1.58,Under construction,2027-07
+Port Arthur LNG Phase 2,Trains 3-4,1.58,Under construction,2031-07
+Rio Grande LNG Phase 1,Train 1I,0.72,Under construction,2027-07
+Rio Grande LNG Phase 1,Train 2I,0.72,Under construction,2027-07
+Rio Grande LNG Phase 1,Train 3I,0.72,Under construction,2028-07
+Rio Grande LNG Phase 2,Train 4I,0.72,Under construction,2030-07
+Rio Grande LNG Phase 2,Train 5I,0.72,Under construction,2031-07
+Woodside Louisiana LNG Phase 1,Trains 1-3,2.18,Under constructionH,2029-07
+Venture Global CP2 Phase 1,Trains 1-26,2.04,Under construction,2027-10
+Venture Global CP2 Phase 2,Trains 27-36,0.61,Under construction,2029-04
+Commonwealth LNG,Trains 1-6,1.09,Under construction,2030-07
+Delfin FLNG,Train 1,0.53,Under construction,2030-07

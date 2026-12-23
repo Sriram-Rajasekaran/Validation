@@ -1,0 +1,19 @@
+group,year,domestic,imports,exports,apparent,withheld,status
+Ball valves,2017,1096142000.0,648145214.0,342690999.0,1401596215.0,False,ok
+Ball valves,2022,1516703000.0,931796648.0,334116165.0,2114383483.0,False,ok
+Butterfly valves,2017,,197920214.0,73729803.0,,True,withheld
+Butterfly valves,2022,327724000.0,249363392.0,87587755.0,489499637.0,False,ok
+Plug valves,2017,503851000.0,51442007.0,73857907.0,481435100.0,False,ok
+Plug valves,2022,978993000.0,78105617.0,69837750.0,987260867.0,False,ok
+Solenoid valves,2017,246795000.0,1683529751.0,1224664909.0,,False,scope mismatch (exports > domestic shipments)
+Solenoid valves,2022,,1932841008.0,1055933458.0,,True,withheld
+Gate/globe/check (industrial),2017,1710718000.0,866995842.0,826141288.0,1751572554.0,False,ok
+Gate/globe/check (industrial),2022,1209218000.0,1140428928.0,849026941.0,1500619987.0,False,ok
+Control & regulating valves,2017,,2401962404.0,2739330460.0,,True,withheld
+Control & regulating valves,2022,1785984000.0,2900922926.0,3138866524.0,,False,scope mismatch (exports > domestic shipments)
+Fluid power valves (aerospace)+(non-aerospace),2017,,1553807058.0,1383396659.0,,True,withheld
+Fluid power valves (aerospace)+(non-aerospace),2022,4420888000.0,1927019583.0,1645541477.0,4702366106.0,False,ok
+Plumbing fixture fittings (faucets etc.),2017,1681614000.0,1136723407.0,163610537.0,2654726870.0,False,ok
+Plumbing fixture fittings (faucets etc.),2022,3260814000.0,1419377626.0,168268534.0,4511923092.0,False,ok
+All valve parts,2017,1157760000.0,3447179543.0,2159948082.0,,False,scope mismatch (exports > domestic shipments)
+All valve parts,2022,2283269000.0,3992812598.0,2344263922.0,,False,scope mismatch (exports > domestic shipments)

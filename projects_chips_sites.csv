@@ -1,0 +1,54 @@
+project,location,amount_m
+TSMC Arizona Project 2,"Phoenix, Arizona",6400.0
+Micron New York Fab 1,"Clay, New York",2900.0
+TSMC Arizona Project 1,"Phoenix, Arizona",2900.0
+Samsung Taylor Fab 1,"Taylor, Texas",2250.0
+TSMC Arizona Project 3,"Phoenix, Arizona",2200.0
+Samsung Taylor Fab 2,"Taylor, Texas",1945.0
+Intel Oregon,"Hillsboro, Oregon",1860.0
+Intel Arizona Fab 52,"Chandler, Arizona",1850.0
+Micron Idaho Fab 1,"Boise, Idaho",1500.0
+Intel Ohio,"Licking County, Ohio",1500.0
+Intel Arizona Fab 62,"Chandler, Arizona",1290.0
+Micron Idaho Fab 2,"Boise, Idaho",1200.0
+GlobalFoundries New York Fab 8.2,"Malta, New York",955.0
+SK hynix Indiana,"West Lafayette, Indiana",950.0
+Texas Instruments Texas SM1,"Sherman, Texas",825.0
+Intel Arizona Fab 42,"Chandler, Arizona",800.0
+Texas Instruments Utah,"Lehi, Utah",700.0
+Intel New Mexico,"Rio Rancho, New Mexico",500.0
+Micron New York Fab 2,"Clay, New York",500.0
+GlobalFoundries New York Fab 8.Auto,"Malta, New York",495.0
+Amkor Arizona,"Peoria, Arizona",400.0
+Samsung Austin,"Austin, Texas",400.0
+GlobalWafers Texas,"Sherman, Texas",380.0
+Hemlock Semiconductor Michigan,"Hemlock, Michigan",320.0
+Micron Virginia,"Manassas, Virginia",275.0
+GlobalFoundries Vermont Fab 9,"Burlington, Vermont",125.0
+Polar Semiconductor Minnesota,"Bloomington, Minnesota",120.0
+Samsung Taylor R&D,"Taylor, Texas",105.0
+Texas Instruments Texas SM2,"Sherman, Texas",75.0
+Absolics Georgia,"Covington, Georgia",75.0
+TSMC Arizona Workforce,"Phoenix, Arizona",65.0
+Intel Workforce,N/A,65.0
+Micron Workforce,N/A,65.0
+Entegris Colorado Project B,"Colorado Springs, Colorado",60.0
+Infinera Pennsylvania,"Bethlehem, Pennsylvania",53.0
+HP Oregon,"Corvallis, Oregon",50.0
+Samsung Texas Workforce,Texas,45.0
+Infinera California,"San Jose, California",40.0
+BAE Systems New Hampshire,"Nashua, New Hampshire",35.507955
+Corning New York,"Canton, New York",32.0
+Rocket Lab New Mexico,"Albuquerque, New Mexico",23.9
+GlobalWafers Missouri,"St. Peters, Missouri",20.0
+Edwards New York,"Genesee County, New York",18.0
+Entegris Colorado Project A,"Colorado Springs, Colorado",15.0
+GlobalFoundries Workforce,N/A,12.0
+Texas Instruments Workforce,N/A,10.0
+SK hynix Indiana Workforce,"West Lafayette, Indiana",8.0
+Amkor Arizona Workforce,"Peoria, Arizona",7.0
+GlobalWafers Texas Workforce,"Sherman, Texas",6.0
+Hemlock Semiconductor Michigan Workforce,"Hemlock, Michigan",5.0
+HP Oregon Workforce,"Corvallis, Oregon",3.0
+Polar Semiconductor Minnesota Workforce,"Bloomington, Minnesota",3.0
+Entegris Colorado Workforce,"Colorado Springs, Colorado",2.0

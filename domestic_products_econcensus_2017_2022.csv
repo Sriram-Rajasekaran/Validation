@@ -1,0 +1,54 @@
+year,napcs,label,category,value_k,withheld
+2017,2017075000,"Manufacturing of nuclear valves (N-stamp only), excluding parts",Nuclear valves,108987.0,False
+2017,2017100000,Manufacturing of parts for nuclear valves (N-stamp only),Valve parts,70058.0,False
+2017,2040975000,"Manufacturing of parts for industrial valves for water works and municipal equipment (IBBM, AWWA, and UL)",Valve parts,439234.0,False
+2017,2040950000,"Manufacturing of industrial valves for water works and municipal equipment (IBBM, AWWA, and UL), excluding parts",Waterworks & municipal valves,1990707.0,False
+2017,2041000000,"Manufacturing of industrial plug valves (all metals, pressures, and types), including lubricated, cylindrical eccentric, and sleeve-lined, excluding parts",Plug valves,503851.0,False
+2017,2041025000,"Manufacturing of parts for industrial plug valves (all metals, pressures, and types), including lubricated, cylindrical eccentric, and sleeve-lined",Valve parts,51319.0,False
+2017,2041050000,"Manufacturing of automatic regulating and control valves and parts (excluding nuclear), power-operated, designed for modulating (throttling) service",Control & regulating valves,,True
+2017,2042400000,Manufacturing of valves (engine intake and exhaust),Engine valves,1264806.0,False
+2017,2044825000,"Manufacturing of gates, globes, angles, straightway (Y-type) check, stop and check, cross, 3- and 4-way, and other industrial valves, excluding parts",Gate/globe/check (industrial),1710718.0,False
+2017,2044850000,"Manufacturing of parts for gates, globes, angles, straightway (Y-type) check, stop and check, cross, 3- and 4-way, and other industrial valves",Valve parts,66176.0,False
+2017,2044875000,"Manufacturing of industrial ball valves (all metals, pressures, and types), including manual and power-operated, on-off valves, excluding parts",Ball valves,1096142.0,False
+2017,2044900000,"Manufacturing of parts for industrial ball valves (all metals, pressures, and types), including manual and power-operated, on-off valves",Valve parts,135175.0,False
+2017,2044925000,"Manufacturing of industrial butterfly valves (all metals, pressures, and types), including manual and power-operated, on-off valves, excluding parts",Butterfly valves,,True
+2017,2044950000,"Manufacturing of parts for industrial butterfly valves (all metals, pressures, and types), including manual and power-operated, on-off valves",Valve parts,7442.0,False
+2017,2044975000,"Manufacturing of all other miscellaneous industrial valves (all metals, pressures, and types), including safety valves",Other industrial valves,3208471.0,False
+2017,2029850000,"Manufacturing of solenoid-operated valves and parts, excluding nuclear and fluid power transfer",Solenoid valves,246795.0,False
+2017,2030525000,Manufacturing of nonaerospace-type hydraulic directional control valves,Fluid power valves (non-aerospace),1186670.0,False
+2017,2030550000,"Manufacturing of nonaerospace-type hydraulic valves, excluding directional control",Fluid power valves (non-aerospace),,True
+2017,2030575000,Manufacturing of nonaerospace-type pneumatic directional control valves,Fluid power valves (non-aerospace),399255.0,False
+2017,2030600000,"Manufacturing of nonaerospace-type pneumatic valves, excluding directional control",Fluid power valves (non-aerospace),,True
+2017,2030625000,Manufacturing of parts for fluid power valves,Valve parts,388356.0,False
+2017,2030925000,Manufacturing of aerospace-type hydraulic fluid power valves,Fluid power valves (aerospace),1514056.0,False
+2017,2030950000,Manufacturing of aerospace-type pneumatic fluid power valves,Fluid power valves (aerospace),318756.0,False
+2017,2027750000,Manufacturing of metal aerosol valves,Aerosol valves,,True
+2017,2038350000,"Manufacturing of metal plumbing and heating valves, including specialties and parts",Plumbing & heating valves,652217.0,False
+2017,2038450000,"Manufacturing of metallic and nonmetallic single lever plumbing fixture controls, two- and three-handle bath and shower fittings, and antiscald bath or shower valves",Plumbing fixture fittings (faucets etc.),1681614.0,False
+2017,4004025000,Wholesale sales of hydraulic and pneumatic valves,WHOLESALE: hydraulic & pneumatic valves,4453236.0,False
+2017,4005075000,"Wholesale sales of industrial valves and fittings, except hydraulic valves and fittings",WHOLESALE: industrial valves & fittings,13193301.0,False
+2022,2027750000,Manufacturing of metal aerosol valves,Aerosol valves,372539.0,False
+2022,2029850000,"Manufacturing of solenoid-operated valves and parts, excluding nuclear and fluid power transfer",Solenoid valves,,True
+2022,2030525000,Manufacturing of nonaerospace-type hydraulic directional control valves,Fluid power valves (non-aerospace),1250652.0,False
+2022,2030550000,"Manufacturing of nonaerospace-type hydraulic valves, excluding directional control",Fluid power valves (non-aerospace),450488.0,False
+2022,2030575000,Manufacturing of nonaerospace-type pneumatic directional control valves,Fluid power valves (non-aerospace),289838.0,False
+2022,2030600000,"Manufacturing of nonaerospace-type pneumatic valves, excluding directional control",Fluid power valves (non-aerospace),763683.0,False
+2022,2030625000,Manufacturing of parts for fluid power valves,Valve parts,761584.0,False
+2022,2030925000,Manufacturing of aerospace-type hydraulic fluid power valves,Fluid power valves (aerospace),1396566.0,False
+2022,2030950000,Manufacturing of aerospace-type pneumatic fluid power valves,Fluid power valves (aerospace),269661.0,False
+2022,2038350000,"Manufacturing of metal plumbing and heating valves, including specialties and parts",Plumbing & heating valves,977365.0,False
+2022,2038450000,"Manufacturing of metallic and nonmetallic single lever plumbing fixture controls, two- and three-handle bath and shower fittings, and antiscald bath or shower valves",Plumbing fixture fittings (faucets etc.),3260814.0,False
+2022,2040950000,"Manufacturing of industrial valves for water works and municipal equipment (IBBM, AWWA, and UL), excluding parts",Waterworks & municipal valves,2581844.0,False
+2022,2040975000,"Manufacturing of parts for industrial valves for water works and municipal equipment (IBBM, AWWA, and UL)",Valve parts,340903.0,False
+2022,2041000000,"Manufacturing of industrial plug valves (all metals, pressures, and types), including lubricated, cylindrical eccentric, and sleeve-lined, excluding parts",Plug valves,978993.0,False
+2022,2041025000,"Manufacturing of parts for industrial plug valves (all metals, pressures, and types), including lubricated, cylindrical eccentric, and sleeve-lined",Valve parts,30143.0,False
+2022,2041050000,"Manufacturing of automatic regulating and control valves and parts (excluding nuclear), power-operated, designed for modulating (throttling) service",Control & regulating valves,1785984.0,False
+2022,2042400000,Manufacturing of valves (engine intake and exhaust),Engine valves,1075587.0,False
+2022,2044825000,"Manufacturing of gates, globes, angles, straightway (Y-type) check, stop and check, cross, 3- and 4-way, and other industrial valves, excluding parts",Gate/globe/check (industrial),1209218.0,False
+2022,2044875000,"Manufacturing of industrial ball valves (all metals, pressures, and types), including manual and power-operated, on-off valves, excluding parts",Ball valves,1516703.0,False
+2022,2044925000,"Manufacturing of industrial butterfly valves (all metals, pressures, and types), including manual and power-operated, on-off valves, excluding parts",Butterfly valves,327724.0,False
+2022,2044975000,"Manufacturing of all other miscellaneous industrial valves (all metals, pressures, and types), including safety valves (excluding ball and butterfly valves, parts for water works and municipal equipment, and parts)",Other industrial valves,2688284.0,False
+2022,2044980000,"Manufacturing of nuclear valves (N-stamp only), excluding parts",Nuclear valves,165055.0,False
+2022,2044990000,Manufacturing of parts for industrial valves (excluding for water works and municipal equipment),Valve parts,1150639.0,False
+2022,4004025000,Wholesale sales of hydraulic and pneumatic valves,WHOLESALE: hydraulic & pneumatic valves,5446806.0,False
+2022,4005075000,"Wholesale sales of industrial valves and fittings, except hydraulic valves and fittings",WHOLESALE: industrial valves & fittings,20033817.0,False
